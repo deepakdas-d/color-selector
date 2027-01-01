@@ -1,0 +1,3306 @@
+[
+  {
+    "id": "A",
+    "name": "Winding journey",
+    "asset": "/logos/A.svg",
+    "sourceFile": "A - Winding journey.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#E8E5FF",
+      "#14255D",
+      "#FFB427"
+    ],
+    "regions": [
+      {
+        "id": "upper-route",
+        "label": "Upper route",
+        "defaultSlot": 1,
+        "originalColor": "#14255D"
+      },
+      {
+        "id": "lower-route",
+        "label": "Lower route",
+        "defaultSlot": 2,
+        "originalColor": "#FFB427"
+      },
+      {
+        "id": "sun",
+        "label": "Sun",
+        "defaultSlot": 2,
+        "originalColor": "#FFB427"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#14255D"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#14255D"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M105 24 C76 18 30 25 18 48 C5 74 78 74 65 88 C87 73 84 61 57 54 C21 44 54 30 105 24Z",
+            "fill": "#14255D"
+          },
+          "fillRegion": "upper-route"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M94 28 C22 40 49 52 77 63 C122 82 67 108 6 109 C74 111 124 95 113 73 C103 52 20 49 94 28Z",
+            "fill": "#FFB427"
+          },
+          "fillRegion": "lower-route"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": "101",
+            "cy": "12",
+            "r": "7",
+            "fill": "#FFB427"
+          },
+          "fillRegion": "sun"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#14255D"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#14255D",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "B",
+    "name": "SH monogram",
+    "asset": "/logos/B.svg",
+    "sourceFile": "B - SH monogram.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#E5E9EF",
+      "#15212D",
+      "#8255ED"
+    ],
+    "regions": [
+      {
+        "id": "letter-s",
+        "label": "S monogram",
+        "defaultSlot": 1,
+        "originalColor": "#15212D"
+      },
+      {
+        "id": "letter-h",
+        "label": "H monogram",
+        "defaultSlot": 2,
+        "originalColor": "#8255ED"
+      },
+      {
+        "id": "s-tail",
+        "label": "Lower accent stroke",
+        "defaultSlot": 2,
+        "originalColor": "#8255ED"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#15212D"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#15212D"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M11 34 L66 9 66 29 30 46 Q25 49 30 52 L66 73 66 94 11 63 Q7 61 7 55 L7 40 Q7 36 11 34Z",
+            "fill": "#15212D"
+          },
+          "fillRegion": "letter-s"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M51 42 L51 23 69 15 69 44 96 57 96 27 113 19 113 93 96 102 96 77 51 56Z",
+            "fill": "#8255ED"
+          },
+          "fillRegion": "letter-h"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M7 97 L53 76 66 94 7 120Z",
+            "fill": "#8255ED"
+          },
+          "fillRegion": "s-tail"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#15212D"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#15212D",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "C",
+    "name": "Open horizon",
+    "asset": "/logos/C.svg",
+    "sourceFile": "C - Open horizon.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#D8F4EF",
+      "#143D43",
+      "#FC6955"
+    ],
+    "regions": [
+      {
+        "id": "arch",
+        "label": "Horizon arch",
+        "defaultSlot": 1,
+        "originalColor": "#143D43"
+      },
+      {
+        "id": "sun",
+        "label": "Rising sun",
+        "defaultSlot": 2,
+        "originalColor": "#FC6955"
+      },
+      {
+        "id": "road",
+        "label": "Winding road",
+        "defaultSlot": 0,
+        "originalColor": "#D8F4EF"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#143D43"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#143D43"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M15 109 V55 A45 45 0 0 1 105 55 V109Z",
+            "fill": "#143D43"
+          },
+          "fillRegion": "arch"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M36 79 A24 24 0 0 1 84 79Z",
+            "fill": "#FC6955"
+          },
+          "fillRegion": "sun"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M105 79 C76 75 26 76 26 94 Q26 100 44 109 H72 Q38 89 58 85 Q78 80 105 79Z",
+            "fill": "#D8F4EF"
+          },
+          "fillRegion": "road"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#143D43"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#143D43",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D",
+    "name": "Sunrise passage",
+    "asset": "/logos/D.svg",
+    "sourceFile": "D - Sunrise passage.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#F7EEDB",
+      "#17487A",
+      "#FFC900"
+    ],
+    "regions": [
+      {
+        "id": "sky-disc",
+        "label": "Upper sky",
+        "defaultSlot": 1,
+        "originalColor": "#17487A"
+      },
+      {
+        "id": "sun",
+        "label": "Sun",
+        "defaultSlot": 2,
+        "originalColor": "#FFC900"
+      },
+      {
+        "id": "passage",
+        "label": "Curved passage",
+        "defaultSlot": 0,
+        "originalColor": "#F7EEDB"
+      },
+      {
+        "id": "lower-horizon",
+        "label": "Lower horizon",
+        "defaultSlot": 1,
+        "originalColor": "#17487A"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#17487A"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#17487A"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": "60",
+            "cy": "60",
+            "r": "48",
+            "fill": "#17487A"
+          },
+          "fillRegion": "sky-disc"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": "68",
+            "cy": "65",
+            "r": "27",
+            "fill": "#FFC900"
+          },
+          "fillRegion": "sun"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M9 83 Q58 57 112 60 Q57 70 12 101Z",
+            "fill": "#F7EEDB"
+          },
+          "fillRegion": "passage"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M12 101 Q51 70 112 62 Q111 112 60 112 Q26 112 12 101Z",
+            "fill": "#17487A"
+          },
+          "fillRegion": "lower-horizon"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#17487A"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#17487A",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "E",
+    "name": "Wings of travel",
+    "asset": "/logos/E.svg",
+    "sourceFile": "E - Wings of travel.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#F4F1DC",
+      "#143B32",
+      "#D9F441"
+    ],
+    "regions": [
+      {
+        "id": "upper-wing",
+        "label": "Upper wing",
+        "defaultSlot": 1,
+        "originalColor": "#143B32"
+      },
+      {
+        "id": "lower-wing",
+        "label": "Lower wing",
+        "defaultSlot": 1,
+        "originalColor": "#143B32"
+      },
+      {
+        "id": "wing-tip",
+        "label": "Wing tip accent",
+        "defaultSlot": 2,
+        "originalColor": "#D9F441"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#143B32"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#143B32"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M7 83 Q23 53 43 47 L109 23 Q96 38 70 49Z",
+            "fill": "#143B32"
+          },
+          "fillRegion": "upper-wing"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M27 106 Q48 72 67 65 L103 47 Q91 76 75 85Z",
+            "fill": "#143B32"
+          },
+          "fillRegion": "lower-wing"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M82 25 Q93 14 116 5 L106 24Z",
+            "fill": "#D9F441"
+          },
+          "fillRegion": "wing-tip"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#143B32",
+            "font-style": "italic"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#143B32",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "F",
+    "name": "Compass aperture",
+    "asset": "/logos/F.svg",
+    "sourceFile": "F - Compass aperture.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#F5EBE2",
+      "#391F3D",
+      "#FF4B38"
+    ],
+    "regions": [
+      {
+        "id": "upper-point",
+        "label": "Upper compass star",
+        "defaultSlot": 1,
+        "originalColor": "#391F3D"
+      },
+      {
+        "id": "lower-point",
+        "label": "Lower compass star",
+        "defaultSlot": 1,
+        "originalColor": "#391F3D"
+      },
+      {
+        "id": "center-dot",
+        "label": "Centre point",
+        "defaultSlot": 2,
+        "originalColor": "#FF4B38"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#391F3D"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#391F3D"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M60 7 Q50 44 15 59 Q50 55 60 50 Q70 55 105 59 Q70 44 60 7Z",
+            "fill": "#391F3D"
+          },
+          "fillRegion": "upper-point"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M60 113 Q50 76 15 61 Q50 65 60 70 Q70 65 105 61 Q70 76 60 113Z",
+            "fill": "#391F3D"
+          },
+          "fillRegion": "lower-point"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": "60",
+            "cy": "60",
+            "r": "4",
+            "fill": "#FF4B38"
+          },
+          "fillRegion": "center-dot"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#391F3D"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#391F3D",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "G",
+    "name": "Connected initials",
+    "asset": "/logos/G.svg",
+    "sourceFile": "G - Connected initials.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#F3DCC2",
+      "#3F2925",
+      "#2455F4"
+    ],
+    "regions": [
+      {
+        "id": "letter-s",
+        "label": "S initial",
+        "defaultSlot": 1,
+        "originalColor": "#3F2925"
+      },
+      {
+        "id": "letter-h",
+        "label": "H initial",
+        "defaultSlot": 2,
+        "originalColor": "#2455F4"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#3F2925"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#3F2925"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M62 12 H43 Q12 12 12 39 Q12 57 40 67 Q50 73 39 81 Q26 88 8 77 V106 H41 Q68 106 70 82 Q71 61 47 53 Q29 48 30 41 Q30 32 42 32 Q52 32 62 38Z",
+            "fill": "#3F2925"
+          },
+          "fillRegion": "letter-s"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M94 12 H114 V106 H94 V75 Q68 42 45 55 Q62 34 94 51Z",
+            "fill": "#2455F4"
+          },
+          "fillRegion": "letter-h"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#3F2925"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#3F2925",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "H",
+    "name": "Two open doors",
+    "asset": "/logos/H.svg",
+    "sourceFile": "H - Two open doors.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#F9D4E3",
+      "#23214E",
+      "#CEEF2D"
+    ],
+    "regions": [
+      {
+        "id": "right-door",
+        "label": "Right open door",
+        "defaultSlot": 2,
+        "originalColor": "#CEEF2D"
+      },
+      {
+        "id": "left-door",
+        "label": "Left open door",
+        "defaultSlot": 1,
+        "originalColor": "#23214E"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#23214E"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#23214E"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M48 20 L114 8 V92 L48 85Z M63 29 V72 L98 77 V25Z",
+            "fill": "#CEEF2D"
+          },
+          "fillRegion": "right-door"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M10 32 L76 44 V100 L10 113Z M26 47 V94 L61 88 V56Z",
+            "fill": "#23214E"
+          },
+          "fillRegion": "left-door"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#23214E"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#23214E",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "I",
+    "name": "Ribbon journey",
+    "asset": "/logos/I.svg",
+    "sourceFile": "I - Ribbon journey.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#E9F4F7",
+      "#163B56",
+      "#C6EC36"
+    ],
+    "regions": [
+      {
+        "id": "ribbon",
+        "label": "Ribbon body",
+        "defaultSlot": 1,
+        "originalColor": "#163B56"
+      },
+      {
+        "id": "ribbon-tips",
+        "label": "Ribbon tips",
+        "defaultSlot": 2,
+        "originalColor": "#C6EC36"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#163B56"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#163B56"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M101 8 L38 29 Q15 37 15 55 Q15 69 44 73 L88 79 Q99 81 83 87 L27 99 Q14 103 13 118 L81 103 Q110 97 110 80 Q110 62 82 60 L35 54 Q22 51 40 44 L101 24Z",
+            "fill": "#163B56"
+          },
+          "fillRegion": "ribbon"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M79 15 L101 8 V24 L79 31Z",
+            "fill": "#C6EC36"
+          },
+          "fillRegion": "ribbon-tips"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M13 118 L13 108 34 101 V113Z",
+            "fill": "#C6EC36"
+          },
+          "fillRegion": "ribbon-tips"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#163B56"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#163B56",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "J",
+    "name": "Open frame",
+    "asset": "/logos/J.svg",
+    "sourceFile": "J - Open frame.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#EEE8F6",
+      "#343132",
+      "#F03838"
+    ],
+    "regions": [
+      {
+        "id": "inner-frame",
+        "label": "Inner corners",
+        "defaultSlot": 1,
+        "originalColor": "#343132"
+      },
+      {
+        "id": "outer-frame",
+        "label": "Outer corners",
+        "defaultSlot": 2,
+        "originalColor": "#F03838"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#343132"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#343132"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M15 20 H48 V34 H29 V52 L15 65Z M72 100 H106 V67 L91 82 V87 H72Z",
+            "fill": "#343132"
+          },
+          "fillRegion": "inner-frame"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M56 25 L108 7 V48 L93 60 V32Z M13 111 V78 L28 66 V95 H50 L45 101Z",
+            "fill": "#F03838"
+          },
+          "fillRegion": "outer-frame"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#343132"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#343132",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "K",
+    "name": "Signature wordmark",
+    "asset": "/logos/K.svg",
+    "sourceFile": "K - Signature wordmark.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#F7E7DC",
+      "#52182B",
+      "#F65C21"
+    ],
+    "regions": [
+      {
+        "id": "monogram",
+        "label": "SH monogram",
+        "defaultSlot": 1,
+        "originalColor": "#52182B"
+      },
+      {
+        "id": "signature-arc",
+        "label": "Signature arcs",
+        "defaultSlot": 2,
+        "originalColor": "#F65C21"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#52182B"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#52182B"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "13",
+            "y": "91",
+            "font-family": "Playfair Display",
+            "font-size": "104",
+            "font-weight": "500",
+            "fill": "#52182B"
+          },
+          "text": "S",
+          "fillRegion": "monogram"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "60",
+            "y": "91",
+            "font-family": "Playfair Display",
+            "font-size": "82",
+            "font-weight": "500",
+            "fill": "#52182B"
+          },
+          "text": "H",
+          "fillRegion": "monogram"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M18 89 Q60 13 107 26",
+            "fill": "none",
+            "stroke": "#F65C21",
+            "stroke-width": "3",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "signature-arc"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#52182B"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#52182B",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M13 -2 Q78 -63 181 -47",
+            "fill": "none",
+            "stroke": "#F65C21",
+            "stroke-width": "2",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "signature-arc"
+        }
+      ]
+    }
+  },
+  {
+    "id": "L",
+    "name": "Parallel routes",
+    "asset": "/logos/L.svg",
+    "sourceFile": "L - Parallel routes.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#F4F0D0",
+      "#222E1E",
+      "#FF6D10"
+    ],
+    "regions": [
+      {
+        "id": "left-route",
+        "label": "Left route",
+        "defaultSlot": 1,
+        "originalColor": "#222E1E"
+      },
+      {
+        "id": "right-route",
+        "label": "Right route",
+        "defaultSlot": 2,
+        "originalColor": "#FF6D10"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#222E1E"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#222E1E"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M56 13 Q87 20 67 39 Q52 50 43 64 Q29 82 26 108 H5 Q19 72 44 52 Q76 26 56 13Z",
+            "fill": "#222E1E"
+          },
+          "fillRegion": "left-route"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M64 13 Q102 20 95 42 Q82 64 98 81 L117 108 H65 Q49 88 65 65 Q98 28 64 13Z",
+            "fill": "#FF6D10"
+          },
+          "fillRegion": "right-route"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#222E1E"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#222E1E",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "M",
+    "name": "Folded map",
+    "asset": "/logos/M.svg",
+    "sourceFile": "M - Folded map.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#EDE7D8",
+      "#20272B",
+      "#00B8D4"
+    ],
+    "regions": [
+      {
+        "id": "map-body",
+        "label": "Map sheet",
+        "defaultSlot": 1,
+        "originalColor": "#20272B"
+      },
+      {
+        "id": "folded-corner",
+        "label": "Folded corner",
+        "defaultSlot": 2,
+        "originalColor": "#00B8D4"
+      },
+      {
+        "id": "route",
+        "label": "Winding route",
+        "defaultSlot": 0,
+        "originalColor": "#EDE7D8"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#20272B"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#20272B"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M30 10 H63 V32 Q63 41 73 41 H99 V101 Q99 112 87 112 H22 V23 Q22 10 30 10Z",
+            "fill": "#20272B"
+          },
+          "fillRegion": "map-body"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M68 10 L99 36 H73 Q68 36 68 31Z",
+            "fill": "#00B8D4"
+          },
+          "fillRegion": "folded-corner"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M65 27 Q28 31 35 54 Q39 65 64 75 Q85 85 67 99 Q57 105 22 112 H70 Q91 102 86 84 Q81 67 56 60 Q35 52 50 42 Q55 38 65 37Z",
+            "fill": "#EDE7D8"
+          },
+          "fillRegion": "route"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#20272B"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#20272B",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "N",
+    "name": "Split H",
+    "asset": "/logos/N.svg",
+    "sourceFile": "N - Split H.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#EFE5C8",
+      "#362D1B",
+      "#00A878"
+    ],
+    "regions": [
+      {
+        "id": "left-half",
+        "label": "Left H pillar",
+        "defaultSlot": 1,
+        "originalColor": "#362D1B"
+      },
+      {
+        "id": "right-half",
+        "label": "Right H pillar",
+        "defaultSlot": 2,
+        "originalColor": "#00A878"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#362D1B"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#362D1B"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M18 22 L47 8 V52 L78 45 18 68Z M18 76 L47 64 V109 H18Z",
+            "fill": "#362D1B"
+          },
+          "fillRegion": "left-half"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M78 24 L103 12 V42 L78 53Z M47 65 L103 49 V100 L78 112 V63Z",
+            "fill": "#00A878"
+          },
+          "fillRegion": "right-half"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#362D1B"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#362D1B",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "O",
+    "name": "Flight path",
+    "asset": "/logos/O.svg",
+    "sourceFile": "O - Flight path.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#CBE7F5",
+      "#102B46",
+      "#FF5A36"
+    ],
+    "regions": [
+      {
+        "id": "flight-path",
+        "label": "Flight path",
+        "defaultSlot": 1,
+        "originalColor": "#102B46"
+      },
+      {
+        "id": "trail-accent",
+        "label": "Trail highlights",
+        "defaultSlot": 2,
+        "originalColor": "#FF5A36"
+      },
+      {
+        "id": "aircraft",
+        "label": "Aircraft",
+        "defaultSlot": 1,
+        "originalColor": "#102B46"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#102B46"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#102B46"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M98 28 Q40 25 24 45 Q11 64 60 74 Q90 82 71 94 Q50 105 12 112 Q91 111 107 89 Q117 70 75 62 Q31 53 48 43 Q65 34 98 28Z",
+            "fill": "#102B46"
+          },
+          "fillRegion": "flight-path"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M95 31 Q37 45 54 52 Q58 54 62 56 Q32 43 95 31Z M72 78 Q88 95 10 110 Q62 110 84 89 Q90 83 72 78Z",
+            "fill": "#FF5A36"
+          },
+          "fillRegion": "trail-accent"
+        },
+        {
+          "tag": "g",
+          "attrs": {
+            "transform": "translate(77 0) scale(.42)"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M13 75 L43 60 22 40 29 36 58 49 82 25 Q91 17 96 23 Q101 29 93 37 L69 61 81 90 75 97 57 74 40 88 39 102 32 106 30 90 14 85 Z",
+                "fill": "#102B46"
+              },
+              "fillRegion": "aircraft"
+            }
+          ]
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#102B46"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#102B46",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P",
+    "name": "Aircraft window",
+    "asset": "/logos/P.svg",
+    "sourceFile": "P - Aircraft window.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#E8E5FF",
+      "#14255D",
+      "#FFB427"
+    ],
+    "regions": [
+      {
+        "id": "window-frame",
+        "label": "Window frame",
+        "defaultSlot": 1,
+        "originalColor": "#14255D"
+      },
+      {
+        "id": "sky",
+        "label": "Sky backdrop",
+        "defaultSlot": 2,
+        "originalColor": "#FFB427"
+      },
+      {
+        "id": "wing",
+        "label": "Aircraft wing",
+        "defaultSlot": 1,
+        "originalColor": "#14255D"
+      },
+      {
+        "id": "sun-clouds",
+        "label": "Sun & clouds",
+        "defaultSlot": 0,
+        "originalColor": "#E8E5FF"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#14255D"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#14255D"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": "17",
+            "y": "5",
+            "width": "86",
+            "height": "108",
+            "rx": "35",
+            "fill": "#14255D"
+          },
+          "fillRegion": "window-frame"
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": "24",
+            "y": "12",
+            "width": "72",
+            "height": "93",
+            "rx": "29",
+            "fill": "#FFB427"
+          },
+          "fillRegion": "sky"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": "79",
+            "cy": "67",
+            "r": "13",
+            "fill": "#E8E5FF"
+          },
+          "fillRegion": "sun-clouds"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M24 69 L57 58 77 38 81 38 74 61 38 97 25 80Z",
+            "fill": "#14255D"
+          },
+          "fillRegion": "wing"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M24 87 Q44 82 57 91 Q64 79 74 86 Q81 77 89 87 L95 78 V85 Q95 105 70 106 H50 Q35 105 24 87Z",
+            "fill": "#E8E5FF"
+          },
+          "fillRegion": "sun-clouds"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M24 76 L58 58 74 61",
+            "fill": "none",
+            "stroke": "#E8E5FF",
+            "stroke-width": "2",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "sun-clouds"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#14255D"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#14255D",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q",
+    "name": "Suitcase & mountains",
+    "asset": "/logos/Q.svg",
+    "sourceFile": "Q - Suitcase & mountains.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#CBE7F5",
+      "#102B46",
+      "#FF5A36"
+    ],
+    "regions": [
+      {
+        "id": "suitcase",
+        "label": "Suitcase & handle",
+        "defaultSlot": 1,
+        "originalColor": "#102B46"
+      },
+      {
+        "id": "mountains",
+        "label": "Mountain corner",
+        "defaultSlot": 2,
+        "originalColor": "#FF5A36"
+      },
+      {
+        "id": "journey",
+        "label": "Journey path & ridge",
+        "defaultSlot": 0,
+        "originalColor": "#CBE7F5"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#102B46"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#102B46"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M42 23 V14 Q42 6 50 6 H70 Q78 6 78 14 V23",
+            "fill": "none",
+            "stroke": "#102B46",
+            "stroke-width": "7",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "suitcase"
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": "14",
+            "y": "25",
+            "width": "92",
+            "height": "80",
+            "rx": "16",
+            "fill": "#102B46"
+          },
+          "fillRegion": "suitcase"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M45 25 H90 Q106 25 106 41 V55 H64 Q43 54 45 25Z",
+            "fill": "#FF5A36"
+          },
+          "fillRegion": "mountains"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M60 53 L78 37 89 47 94 43 106 55",
+            "fill": "none",
+            "stroke": "#CBE7F5",
+            "stroke-width": "4.2",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "journey"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M64 51 C28 52 12 65 37 74 C52 80 85 82 72 92 Q63 100 23 105 H80 Q103 90 86 78 Q72 68 49 64 Q37 61 64 51Z",
+            "fill": "#CBE7F5"
+          },
+          "fillRegion": "journey"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M27 108 H40 Q40 118 33.5 118 Q27 118 27 108Z M80 108 H93 Q93 118 86.5 118 Q80 118 80 108Z",
+            "fill": "#102B46"
+          },
+          "fillRegion": "suitcase"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#102B46"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#102B46",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R",
+    "name": "World in your hand",
+    "asset": "/logos/R.svg",
+    "sourceFile": "R - World in your hand.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#F3DCC2",
+      "#3F2925",
+      "#2455F4"
+    ],
+    "regions": [
+      {
+        "id": "suitcase-body",
+        "label": "Suitcase body",
+        "defaultSlot": 1,
+        "originalColor": "#3F2925"
+      },
+      {
+        "id": "handle-wheels",
+        "label": "Handle & wheels",
+        "defaultSlot": 2,
+        "originalColor": "#2455F4"
+      },
+      {
+        "id": "globe-lines",
+        "label": "Globe lines",
+        "defaultSlot": 0,
+        "originalColor": "#F3DCC2"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#3F2925"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#3F2925"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M43 22 V13 Q43 7 50 7 H70 Q77 7 77 13 V22",
+            "fill": "none",
+            "stroke": "#2455F4",
+            "stroke-width": "7",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "handle-wheels"
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": "13",
+            "y": "25",
+            "width": "94",
+            "height": "79",
+            "rx": "15",
+            "fill": "#3F2925"
+          },
+          "fillRegion": "suitcase-body"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M60 25 Q13 53 14 66 Q18 92 60 104 Q29 67 60 25 M60 25 Q91 67 60 104 M60 25 Q107 53 106 66 Q102 92 60 104 M14 66 Q60 59 106 66",
+            "fill": "none",
+            "stroke": "#F3DCC2",
+            "stroke-width": "5",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "globe-lines"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M27 108 H41 Q41 118 34 118 Q27 118 27 108Z M79 108 H93 Q93 118 86 118 Q79 118 79 108Z",
+            "fill": "#2455F4"
+          },
+          "fillRegion": "handle-wheels"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#3F2925"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#3F2925",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "S",
+    "name": "Window seat",
+    "asset": "/logos/S.svg",
+    "sourceFile": "S - Window seat.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#D9EBF5",
+      "#63243D",
+      "#FFCE32"
+    ],
+    "regions": [
+      {
+        "id": "window-frame",
+        "label": "Window frame",
+        "defaultSlot": 1,
+        "originalColor": "#63243D"
+      },
+      {
+        "id": "window-pane",
+        "label": "Window glass",
+        "defaultSlot": 0,
+        "originalColor": "#D9EBF5"
+      },
+      {
+        "id": "sun",
+        "label": "Sun",
+        "defaultSlot": 2,
+        "originalColor": "#FFCE32"
+      },
+      {
+        "id": "wing",
+        "label": "Aircraft wing",
+        "defaultSlot": 1,
+        "originalColor": "#63243D"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#63243D"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#63243D"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": "17",
+            "y": "5",
+            "width": "86",
+            "height": "108",
+            "rx": "35",
+            "fill": "#63243D"
+          },
+          "fillRegion": "window-frame"
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": "24",
+            "y": "12",
+            "width": "72",
+            "height": "94",
+            "rx": "29",
+            "fill": "#D9EBF5"
+          },
+          "fillRegion": "window-pane"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": "45",
+            "cy": "36",
+            "r": "14",
+            "fill": "#FFCE32"
+          },
+          "fillRegion": "sun"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M27 70 L71 56 88 38 92 38 82 64 44 99 40 96 65 75 56 80 85 77 86 73 72 70 83 61 27 80Z",
+            "fill": "#63243D"
+          },
+          "fillRegion": "wing"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#63243D"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#63243D",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "T",
+    "name": "Peaks to shores",
+    "asset": "/logos/T.svg",
+    "sourceFile": "T - Peaks to shores.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#F4F1DC",
+      "#143B32",
+      "#D9F441"
+    ],
+    "regions": [
+      {
+        "id": "sun",
+        "label": "Sun",
+        "defaultSlot": 2,
+        "originalColor": "#D9F441"
+      },
+      {
+        "id": "mountain-sea",
+        "label": "Peaks & shores body",
+        "defaultSlot": 1,
+        "originalColor": "#143B32"
+      },
+      {
+        "id": "snow-waves",
+        "label": "Snow & waves",
+        "defaultSlot": 0,
+        "originalColor": "#F4F1DC"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#143B32"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#143B32"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": "89",
+            "cy": "28",
+            "r": "17",
+            "fill": "#D9F441"
+          },
+          "fillRegion": "sun"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M8 77 Q11 66 37 43 L44 46 61 25 111 68 Q120 80 111 101 Q91 120 32 111 Q7 102 8 77Z",
+            "fill": "#143B32"
+          },
+          "fillRegion": "mountain-sea"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M18 70 L40 49 47 53 62 30 92 60 74 51 70 57 64 48 42 69 44 59Z",
+            "fill": "#F4F1DC"
+          },
+          "fillRegion": "snow-waves"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M8 85 Q27 96 55 77 Q88 54 105 80 Q112 93 106 100 Q94 80 81 92 Q76 104 93 107 Q75 116 63 99 Q53 83 84 78 Q62 77 35 94 Q13 108 8 85Z",
+            "fill": "#F4F1DC"
+          },
+          "fillRegion": "snow-waves"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M23 108 Q38 96 54 104 Q69 112 85 111 Q69 119 45 116Z",
+            "fill": "#F4F1DC"
+          },
+          "fillRegion": "snow-waves"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#143B32"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#143B32",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "U",
+    "name": "Discover more",
+    "asset": "/logos/U.svg",
+    "sourceFile": "U - Discover more.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#E9F4F7",
+      "#163B56",
+      "#C6EC36"
+    ],
+    "regions": [
+      {
+        "id": "binoculars",
+        "label": "Binoculars & hills",
+        "defaultSlot": 1,
+        "originalColor": "#163B56"
+      },
+      {
+        "id": "lenses",
+        "label": "Lenses & snow ridge",
+        "defaultSlot": 0,
+        "originalColor": "#E9F4F7"
+      },
+      {
+        "id": "sun",
+        "label": "Sun",
+        "defaultSlot": 2,
+        "originalColor": "#C6EC36"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#163B56"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#163B56"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M7 46 L28 19 Q36 13 47 18 L48 25 H72 Q77 12 91 19 L114 46 Q126 77 103 98 Q78 113 60 89 Q41 113 17 98 Q-3 82 7 46Z",
+            "fill": "#163B56"
+          },
+          "fillRegion": "binoculars"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": "32",
+            "cy": "65",
+            "r": "22",
+            "fill": "#E9F4F7"
+          },
+          "fillRegion": "lenses"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": "88",
+            "cy": "65",
+            "r": "22",
+            "fill": "#E9F4F7"
+          },
+          "fillRegion": "lenses"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": "32",
+            "cy": "57",
+            "r": "10",
+            "fill": "#C6EC36"
+          },
+          "fillRegion": "sun"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M11 77 Q23 65 35 72 L53 82 Q40 100 20 91Z M67 78 L92 55 110 74 107 85 Q88 101 67 78Z",
+            "fill": "#163B56"
+          },
+          "fillRegion": "binoculars"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M78 74 L92 60 101 70 94 67 88 72 86 69Z",
+            "fill": "#E9F4F7"
+          },
+          "fillRegion": "lenses"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#163B56"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#163B56",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "V",
+    "name": "Together",
+    "asset": "/logos/V.svg",
+    "sourceFile": "V - Together.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#E2EFD7",
+      "#253C29",
+      "#F43F78"
+    ],
+    "regions": [
+      {
+        "id": "left-tag",
+        "label": "Left luggage tag",
+        "defaultSlot": 2,
+        "originalColor": "#F43F78"
+      },
+      {
+        "id": "right-tag",
+        "label": "Right luggage tag",
+        "defaultSlot": 1,
+        "originalColor": "#253C29"
+      },
+      {
+        "id": "tag-details",
+        "label": "Plane & tag details",
+        "defaultSlot": 0,
+        "originalColor": "#E2EFD7"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#253C29"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#253C29"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "g",
+          "attrs": {
+            "transform": "translate(0 33) rotate(-38 21 40)"
+          },
+          "children": [
+            {
+              "tag": "rect",
+              "attrs": {
+                "x": "0",
+                "y": "0",
+                "width": "43",
+                "height": "81",
+                "rx": "7",
+                "fill": "#F43F78"
+              },
+              "fillRegion": "left-tag"
+            },
+            {
+              "tag": "circle",
+              "attrs": {
+                "cx": "21.5",
+                "cy": "0",
+                "r": "7",
+                "fill": "#E2EFD7"
+              },
+              "fillRegion": "tag-details"
+            },
+            {
+              "tag": "g",
+              "attrs": {
+                "transform": "translate(8 15) scale(.29)"
+              },
+              "children": [
+                {
+                  "tag": "path",
+                  "attrs": {
+                    "d": "M13 75 L43 60 22 40 29 36 58 49 82 25 Q91 17 96 23 Q101 29 93 37 L69 61 81 90 75 97 57 74 40 88 39 102 32 106 30 90 14 85 Z",
+                    "fill": "#E2EFD7"
+                  },
+                  "fillRegion": "tag-details"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "g",
+          "attrs": {
+            "transform": "translate(56 27) rotate(38 21 40)"
+          },
+          "children": [
+            {
+              "tag": "rect",
+              "attrs": {
+                "x": "0",
+                "y": "0",
+                "width": "43",
+                "height": "85",
+                "rx": "7",
+                "fill": "#253C29"
+              },
+              "fillRegion": "right-tag"
+            },
+            {
+              "tag": "circle",
+              "attrs": {
+                "cx": "21.5",
+                "cy": "0",
+                "r": "7",
+                "fill": "#E2EFD7"
+              },
+              "fillRegion": "tag-details"
+            },
+            {
+              "tag": "g",
+              "attrs": {
+                "transform": "translate(8 15) scale(.29)"
+              },
+              "children": [
+                {
+                  "tag": "path",
+                  "attrs": {
+                    "d": "M13 75 L43 60 22 40 29 36 58 49 82 25 Q91 17 96 23 Q101 29 93 37 L69 61 81 90 75 97 57 74 40 88 39 102 32 106 30 90 14 85 Z",
+                    "fill": "#E2EFD7"
+                  },
+                  "fillRegion": "tag-details"
+                }
+              ]
+            },
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M8 65 H15 V68 H8Z M19 65 H26 V68 H19Z M30 65 H37 V68 H30Z",
+                "fill": "#E2EFD7"
+              },
+              "fillRegion": "tag-details"
+            }
+          ]
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#253C29"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#253C29",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "W",
+    "name": "Memories to keep",
+    "asset": "/logos/W.svg",
+    "sourceFile": "W - Memories to keep.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#F1D9C9",
+      "#2A4053",
+      "#17CDB8"
+    ],
+    "regions": [
+      {
+        "id": "postcard",
+        "label": "Postcard body",
+        "defaultSlot": 1,
+        "originalColor": "#2A4053"
+      },
+      {
+        "id": "sun-plane",
+        "label": "Sun & paper plane",
+        "defaultSlot": 2,
+        "originalColor": "#17CDB8"
+      },
+      {
+        "id": "wave-lines",
+        "label": "Wave & stamp lines",
+        "defaultSlot": 0,
+        "originalColor": "#F1D9C9"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#2A4053"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#2A4053"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": "9",
+            "y": "31",
+            "width": "93",
+            "height": "70",
+            "rx": "9",
+            "fill": "#2A4053"
+          },
+          "fillRegion": "postcard"
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": "40",
+            "cy": "59",
+            "r": "17",
+            "fill": "#17CDB8"
+          },
+          "fillRegion": "sun-plane"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M10 75 Q32 59 53 69 Q68 75 92 47 L101 50 Q76 89 41 80 Q25 77 10 86Z",
+            "fill": "#F1D9C9"
+          },
+          "fillRegion": "wave-lines"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M74 80 H93 M74 90 H93",
+            "fill": "none",
+            "stroke": "#F1D9C9",
+            "stroke-width": "3",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "wave-lines"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M72 24 L117 11 106 47 94 35 115 13 86 30Z",
+            "fill": "#17CDB8"
+          },
+          "fillRegion": "sun-plane"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#2A4053"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#2A4053",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "X",
+    "name": "Passport to possibility",
+    "asset": "/logos/X.svg",
+    "sourceFile": "X - Passport to possibility.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#E5E9EF",
+      "#15212D",
+      "#8255ED"
+    ],
+    "regions": [
+      {
+        "id": "passport-front",
+        "label": "Passport cover",
+        "defaultSlot": 1,
+        "originalColor": "#15212D"
+      },
+      {
+        "id": "passport-back",
+        "label": "Inner page",
+        "defaultSlot": 2,
+        "originalColor": "#8255ED"
+      },
+      {
+        "id": "emblems",
+        "label": "Globe & plane emblems",
+        "defaultSlot": 0,
+        "originalColor": "#E5E9EF"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#15212D"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#15212D"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M15 35 L77 9 Q84 6 83 15 L79 93 Q79 98 71 102 L15 117 Q9 119 9 111 L10 44 Q10 38 15 35Z",
+            "fill": "#15212D"
+          },
+          "fillRegion": "passport-front"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M87 29 L113 20 Q119 19 117 27 L106 99 Q105 105 98 106 L20 117 78 101 Q84 99 84 91Z",
+            "fill": "#8255ED"
+          },
+          "fillRegion": "passport-back"
+        },
+        {
+          "tag": "g",
+          "attrs": {
+            "transform": "translate(18 35) scale(.62)"
+          },
+          "children": [
+            {
+              "tag": "ellipse",
+              "attrs": {
+                "cx": "60",
+                "cy": "60",
+                "rx": "39",
+                "ry": "39",
+                "fill": "#15212D",
+                "stroke": "#E5E9EF",
+                "stroke-width": "3.5"
+              },
+              "fillRegion": "passport-front",
+              "strokeRegion": "emblems"
+            },
+            {
+              "tag": "ellipse",
+              "attrs": {
+                "cx": "60",
+                "cy": "60",
+                "rx": "17.55",
+                "ry": "37",
+                "fill": "none",
+                "stroke": "#E5E9EF",
+                "stroke-width": "3.8"
+              },
+              "strokeRegion": "emblems"
+            },
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M23 60 H97",
+                "fill": "none",
+                "stroke": "#E5E9EF",
+                "stroke-width": "3.5",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              },
+              "strokeRegion": "emblems"
+            },
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M28.020000000000003 40.89 Q60 51.42 91.97999999999999 40.89",
+                "fill": "none",
+                "stroke": "#E5E9EF",
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              },
+              "strokeRegion": "emblems"
+            },
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M28.020000000000003 79.11 Q60 68.58 91.97999999999999 79.11",
+                "fill": "none",
+                "stroke": "#E5E9EF",
+                "stroke-width": "3",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round"
+              },
+              "strokeRegion": "emblems"
+            }
+          ]
+        },
+        {
+          "tag": "g",
+          "attrs": {
+            "transform": "translate(81 37) scale(.34)"
+          },
+          "children": [
+            {
+              "tag": "path",
+              "attrs": {
+                "d": "M13 75 L43 60 22 40 29 36 58 49 82 25 Q91 17 96 23 Q101 29 93 37 L69 61 81 90 75 97 57 74 40 88 39 102 32 106 30 90 14 85 Z",
+                "fill": "#E5E9EF"
+              },
+              "fillRegion": "emblems"
+            }
+          ]
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#15212D"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#15212D",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Y",
+    "name": "Happy arrival",
+    "asset": "/logos/Y.svg",
+    "sourceFile": "Y - Happy arrival.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#F7EEDB",
+      "#17487A",
+      "#FFC900"
+    ],
+    "regions": [
+      {
+        "id": "suitcase",
+        "label": "Suitcase & wheels",
+        "defaultSlot": 1,
+        "originalColor": "#17487A"
+      },
+      {
+        "id": "ribbon",
+        "label": "Luggage ribbon",
+        "defaultSlot": 2,
+        "originalColor": "#FFC900"
+      },
+      {
+        "id": "smile",
+        "label": "Smile curve",
+        "defaultSlot": 0,
+        "originalColor": "#F7EEDB"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#17487A"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#17487A"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M50 43 V9 H70 V43",
+            "fill": "none",
+            "stroke": "#17487A",
+            "stroke-width": "5",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "suitcase"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M73 10 Q85 3 97 12 Q108 17 114 13 Q108 34 92 27 Q78 23 73 29Z",
+            "fill": "#FFC900"
+          },
+          "fillRegion": "ribbon"
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": "31",
+            "y": "42",
+            "width": "61",
+            "height": "68",
+            "rx": "13",
+            "fill": "#17487A"
+          },
+          "fillRegion": "suitcase"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M32 76 Q61 96 91 76 Q84 93 62 94 Q42 94 32 76Z",
+            "fill": "#F7EEDB"
+          },
+          "fillRegion": "smile"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M40 112 H51 Q51 120 45.5 120 Q40 120 40 112Z M72 112 H83 Q83 120 77.5 120 Q72 120 72 112Z",
+            "fill": "#17487A"
+          },
+          "fillRegion": "suitcase"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "DM Sans",
+            "font-size": "54",
+            "font-weight": "700",
+            "fill": "#17487A"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#17487A",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Z",
+    "name": "The world above",
+    "asset": "/logos/Z.svg",
+    "sourceFile": "Z - The world above.svg",
+    "viewBox": "0 0 640 260",
+    "iconViewBox": "-6 -2 132 128",
+    "originalPalette": [
+      "#D8F4EF",
+      "#143D43",
+      "#FC6955"
+    ],
+    "regions": [
+      {
+        "id": "balloon",
+        "label": "Balloon & ropes",
+        "defaultSlot": 1,
+        "originalColor": "#143D43"
+      },
+      {
+        "id": "basket",
+        "label": "Suitcase basket",
+        "defaultSlot": 2,
+        "originalColor": "#FC6955"
+      },
+      {
+        "id": "stripes",
+        "label": "Balloon & basket lines",
+        "defaultSlot": 0,
+        "originalColor": "#D8F4EF"
+      },
+      {
+        "id": "wordmark",
+        "label": "Shobha wordmark",
+        "defaultSlot": 1,
+        "originalColor": "#143D43"
+      },
+      {
+        "id": "tagline",
+        "label": "HOLIDAYS tagline",
+        "defaultSlot": 1,
+        "originalColor": "#143D43"
+      }
+    ],
+    "iconGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(90 40) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M60 5 C91 5 110 24 108 45 Q106 65 76 86 H44 Q14 65 12 45 C10 24 29 5 60 5Z",
+            "fill": "#143D43"
+          },
+          "fillRegion": "balloon"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M60 5 Q25 34 48 86 H53 Q32 38 60 5Z M60 5 Q95 34 72 86 H67 Q88 38 60 5Z",
+            "fill": "#D8F4EF"
+          },
+          "fillRegion": "stripes"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M44 84 L50 96 M76 84 L70 96",
+            "fill": "none",
+            "stroke": "#143D43",
+            "stroke-width": "3",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "balloon"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M53 98 V95 Q53 91 57 91 H63 Q67 91 67 95 V98",
+            "fill": "none",
+            "stroke": "#FC6955",
+            "stroke-width": "4",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "basket"
+        },
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": "39",
+            "y": "98",
+            "width": "42",
+            "height": "21",
+            "rx": "5",
+            "fill": "#FC6955"
+          },
+          "fillRegion": "basket"
+        },
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M40 108 H80 M49 105 V111 M71 105 V111",
+            "fill": "none",
+            "stroke": "#D8F4EF",
+            "stroke-width": "2.5",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          },
+          "strokeRegion": "stripes"
+        }
+      ]
+    },
+    "wordmarkGroup": {
+      "tag": "g",
+      "attrs": {
+        "transform": "translate(293.0 140.8) scale(1.4)"
+      },
+      "children": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "0",
+            "y": "0",
+            "font-family": "Playfair Display",
+            "font-size": "54",
+            "font-weight": "500",
+            "fill": "#143D43"
+          },
+          "text": "Shobha",
+          "fillRegion": "wordmark"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": "2",
+            "y": "31",
+            "font-family": "DM Sans",
+            "font-size": "19",
+            "font-weight": "600",
+            "fill": "#143D43",
+            "letter-spacing": "5.5"
+          },
+          "text": "HOLIDAYS",
+          "fillRegion": "tagline"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,3062 @@
+[
+  {
+    "id": "001-kyoto-edition",
+    "number": "001",
+    "name": "Kyoto Edition",
+    "category": "Premium & luxury",
+    "description": "Refined, contemporary and expressive.",
+    "colours": [
+      "#F5EBE2",
+      "#391F3D",
+      "#FF4B38"
+    ],
+    "colourNames": [
+      "Warm ivory",
+      "Aubergine",
+      "Bright vermilion"
+    ]
+  },
+  {
+    "id": "002-rosewood",
+    "number": "002",
+    "name": "Rosewood",
+    "category": "Premium & luxury",
+    "description": "Intimate, elegant and sophisticated.",
+    "colours": [
+      "#F2E9E4",
+      "#65001B",
+      "#CDA16E"
+    ],
+    "colourNames": [
+      "Soft blush",
+      "Burgundy",
+      "Muted gold"
+    ]
+  },
+  {
+    "id": "003-grand-tour",
+    "number": "003",
+    "name": "Grand Tour",
+    "category": "Premium & luxury",
+    "description": "Timeless, understated and polished.",
+    "colours": [
+      "#F5F0E6",
+      "#191C25",
+      "#B88D49"
+    ],
+    "colourNames": [
+      "Antique ivory",
+      "Ink black",
+      "Brushed gold"
+    ]
+  },
+  {
+    "id": "004-silk-route",
+    "number": "004",
+    "name": "Silk Route",
+    "category": "Premium & luxury",
+    "description": "Cultured, elegant and unexpected.",
+    "colours": [
+      "#E6F3E2",
+      "#65001B",
+      "#EBC0B0"
+    ],
+    "colourNames": [
+      "Pale pine",
+      "Deep burgundy",
+      "Warm blush"
+    ]
+  },
+  {
+    "id": "005-sapphire-club",
+    "number": "005",
+    "name": "Sapphire Club",
+    "category": "Premium & luxury",
+    "description": "Assured, exclusive and classic.",
+    "colours": [
+      "#EEF0F9",
+      "#1A2858",
+      "#D6AD70"
+    ],
+    "colourNames": [
+      "Porcelain blue",
+      "Sapphire",
+      "Champagne gold"
+    ]
+  },
+  {
+    "id": "006-velvet-escape",
+    "number": "006",
+    "name": "Velvet Escape",
+    "category": "Premium & luxury",
+    "description": "Graceful, intimate and expressive.",
+    "colours": [
+      "#F5E6EE",
+      "#532B49",
+      "#DD8670"
+    ],
+    "colourNames": [
+      "Dusty pink",
+      "Velvet plum",
+      "Soft coral"
+    ]
+  },
+  {
+    "id": "007-champagne-suite",
+    "number": "007",
+    "name": "Champagne Suite",
+    "category": "Premium & luxury",
+    "description": "Understated, exclusive, timeless.",
+    "colours": [
+      "#F8F1DC",
+      "#182B27",
+      "#BBA16A"
+    ],
+    "colourNames": [
+      "Champagne",
+      "Black jade",
+      "Antique gold"
+    ]
+  },
+  {
+    "id": "008-imperial",
+    "number": "008",
+    "name": "Imperial",
+    "category": "Premium & luxury",
+    "description": "Refined, intimate, sophisticated.",
+    "colours": [
+      "#F2E7DF",
+      "#392525",
+      "#D4B0AD"
+    ],
+    "colourNames": [
+      "Ivory rose",
+      "Dark mahogany",
+      "Dusty rose"
+    ]
+  },
+  {
+    "id": "009-platinum-coast",
+    "number": "009",
+    "name": "Platinum Coast",
+    "category": "Premium & luxury",
+    "description": "Cool, composed, elegant.",
+    "colours": [
+      "#EDF0F1",
+      "#242D38",
+      "#82A7B8"
+    ],
+    "colourNames": [
+      "Pearl",
+      "Midnight slate",
+      "Steel blue"
+    ]
+  },
+  {
+    "id": "010-heritage-gold",
+    "number": "010",
+    "name": "Heritage Gold",
+    "category": "Premium & luxury",
+    "description": "Rich, traditional, polished.",
+    "colours": [
+      "#F6E8C8",
+      "#4D2523",
+      "#DFAE52"
+    ],
+    "colourNames": [
+      "Cream",
+      "Oxblood",
+      "Gold"
+    ]
+  },
+  {
+    "id": "011-modern-maison",
+    "number": "011",
+    "name": "Modern Maison",
+    "category": "Premium & luxury",
+    "description": "Artful, chic, distinctive.",
+    "colours": [
+      "#F0E9E0",
+      "#25213C",
+      "#B69AD8"
+    ],
+    "colourNames": [
+      "Linen",
+      "Deep violet",
+      "Soft amethyst"
+    ]
+  },
+  {
+    "id": "012-private-island",
+    "number": "012",
+    "name": "Private Island",
+    "category": "Premium & luxury",
+    "description": "Quiet, exclusive, natural.",
+    "colours": [
+      "#E6EFE7",
+      "#234D3A",
+      "#B99554"
+    ],
+    "colourNames": [
+      "Pale jade",
+      "Garden green",
+      "Brass"
+    ]
+  },
+  {
+    "id": "013-open-road",
+    "number": "013",
+    "name": "Open Road",
+    "category": "Transport & aviation",
+    "description": "Modern, clean and free-spirited.",
+    "colours": [
+      "#EDE7D8",
+      "#20272B",
+      "#00B8D4"
+    ],
+    "colourNames": [
+      "Warm stone",
+      "Graphite",
+      "Clear cyan"
+    ]
+  },
+  {
+    "id": "014-jetstream",
+    "number": "014",
+    "name": "Jetstream",
+    "category": "Transport & aviation",
+    "description": "Professional, adaptable and optimistic.",
+    "colours": [
+      "#E8EDF4",
+      "#2B304B",
+      "#F1B847"
+    ],
+    "colourNames": [
+      "Cloud grey",
+      "Deep indigo",
+      "Gold yellow"
+    ]
+  },
+  {
+    "id": "015-blue-horizon",
+    "number": "015",
+    "name": "Blue Horizon",
+    "category": "Transport & aviation",
+    "description": "Confident, modern and approachable.",
+    "colours": [
+      "#DCE9FF",
+      "#172B78",
+      "#FF884D"
+    ],
+    "colourNames": [
+      "Sky blue",
+      "Royal navy",
+      "Tangerine"
+    ]
+  },
+  {
+    "id": "016-harbour-club",
+    "number": "016",
+    "name": "Harbour Club",
+    "category": "Transport & aviation",
+    "description": "Composed, capable and fresh.",
+    "colours": [
+      "#F1F3EE",
+      "#22384A",
+      "#00AD9A"
+    ],
+    "colourNames": [
+      "Soft white",
+      "Harbour grey",
+      "Turquoise"
+    ]
+  },
+  {
+    "id": "017-runway",
+    "number": "017",
+    "name": "Runway",
+    "category": "Transport & aviation",
+    "description": "Precise, fast, dependable.",
+    "colours": [
+      "#E6EDF6",
+      "#1B2B47",
+      "#EF6946"
+    ],
+    "colourNames": [
+      "Cloud blue",
+      "Aviation navy",
+      "Safety orange"
+    ]
+  },
+  {
+    "id": "018-express-lane",
+    "number": "018",
+    "name": "Express Lane",
+    "category": "Transport & aviation",
+    "description": "Efficient, bold, contemporary.",
+    "colours": [
+      "#F4F3E7",
+      "#142443",
+      "#A9E72C"
+    ],
+    "colourNames": [
+      "Warm white",
+      "Night navy",
+      "Acid lime"
+    ]
+  },
+  {
+    "id": "019-terminal",
+    "number": "019",
+    "name": "Terminal",
+    "category": "Transport & aviation",
+    "description": "Structured, modern, clear.",
+    "colours": [
+      "#E9E6E2",
+      "#2D323B",
+      "#2A75F0"
+    ],
+    "colourNames": [
+      "Silver grey",
+      "Graphite",
+      "Signal blue"
+    ]
+  },
+  {
+    "id": "020-skyline-transit",
+    "number": "020",
+    "name": "Skyline Transit",
+    "category": "Transport & aviation",
+    "description": "Open, mobile, upbeat.",
+    "colours": [
+      "#D9F1F6",
+      "#174E68",
+      "#FFD557"
+    ],
+    "colourNames": [
+      "Ice cyan",
+      "Steel blue",
+      "Yellow"
+    ]
+  },
+  {
+    "id": "021-railway-classic",
+    "number": "021",
+    "name": "Railway Classic",
+    "category": "Transport & aviation",
+    "description": "Heritage, steady, reliable.",
+    "colours": [
+      "#F4ECDC",
+      "#522C2B",
+      "#CFB251"
+    ],
+    "colourNames": [
+      "Cream",
+      "Railway burgundy",
+      "Brass"
+    ]
+  },
+  {
+    "id": "022-metro-flow",
+    "number": "022",
+    "name": "Metro Flow",
+    "category": "Transport & aviation",
+    "description": "Connected, direct, accessible.",
+    "colours": [
+      "#E3F1EB",
+      "#134C43",
+      "#EF4D43"
+    ],
+    "colourNames": [
+      "Mint",
+      "Transit teal",
+      "Red"
+    ]
+  },
+  {
+    "id": "023-roadline",
+    "number": "023",
+    "name": "Roadline",
+    "category": "Transport & aviation",
+    "description": "Practical, energetic, road-ready.",
+    "colours": [
+      "#F6E8D4",
+      "#432E29",
+      "#FF9D30"
+    ],
+    "colourNames": [
+      "Sand",
+      "Asphalt brown",
+      "Amber"
+    ]
+  },
+  {
+    "id": "024-blue-terminal",
+    "number": "024",
+    "name": "Blue Terminal",
+    "category": "Transport & aviation",
+    "description": "Clean, orderly, progressive.",
+    "colours": [
+      "#F0F4F8",
+      "#27416E",
+      "#819AFB"
+    ],
+    "colourNames": [
+      "Cloud white",
+      "Deep blue",
+      "Periwinkle"
+    ]
+  },
+  {
+    "id": "025-atlantic-current",
+    "number": "025",
+    "name": "Atlantic Current",
+    "category": "Trust & professionalism",
+    "description": "Reliable, open and energetic.",
+    "colours": [
+      "#CBE7F5",
+      "#102B46",
+      "#FF5A36"
+    ],
+    "colourNames": [
+      "Glacier blue",
+      "Midnight navy",
+      "Vivid coral"
+    ]
+  },
+  {
+    "id": "026-ocean-passport",
+    "number": "026",
+    "name": "Ocean Passport",
+    "category": "Trust & professionalism",
+    "description": "Friendly, established and sunny.",
+    "colours": [
+      "#E1F3F2",
+      "#074B56",
+      "#F4B544"
+    ],
+    "colourNames": [
+      "Sea mist",
+      "Deep teal",
+      "Golden amber"
+    ]
+  },
+  {
+    "id": "027-pacific-daylight",
+    "number": "027",
+    "name": "Pacific Daylight",
+    "category": "Trust & professionalism",
+    "description": "Optimistic, clear and welcoming.",
+    "colours": [
+      "#E8F4FF",
+      "#205D8F",
+      "#FFCB3D"
+    ],
+    "colourNames": [
+      "Powder blue",
+      "Ocean blue",
+      "Sun yellow"
+    ]
+  },
+  {
+    "id": "028-continental",
+    "number": "028",
+    "name": "Continental",
+    "category": "Trust & professionalism",
+    "description": "International, clear and approachable.",
+    "colours": [
+      "#F3F4ED",
+      "#223B70",
+      "#80D6A3"
+    ],
+    "colourNames": [
+      "Soft white",
+      "Continental navy",
+      "Spring mint"
+    ]
+  },
+  {
+    "id": "029-reliable-path",
+    "number": "029",
+    "name": "Reliable Path",
+    "category": "Trust & professionalism",
+    "description": "Dependable, calm, clear.",
+    "colours": [
+      "#F0F1F5",
+      "#233757",
+      "#2FA6A5"
+    ],
+    "colourNames": [
+      "Pale grey",
+      "Navy",
+      "Aqua teal"
+    ]
+  },
+  {
+    "id": "030-blue-assurance",
+    "number": "030",
+    "name": "Blue Assurance",
+    "category": "Trust & professionalism",
+    "description": "Established, friendly, steady.",
+    "colours": [
+      "#EEF6F9",
+      "#16577B",
+      "#D9A04C"
+    ],
+    "colourNames": [
+      "Ice blue",
+      "Ocean navy",
+      "Ochre"
+    ]
+  },
+  {
+    "id": "031-clear-promise",
+    "number": "031",
+    "name": "Clear Promise",
+    "category": "Trust & professionalism",
+    "description": "Grounded, trustworthy, fresh.",
+    "colours": [
+      "#F4F5EC",
+      "#23473A",
+      "#3F91D4"
+    ],
+    "colourNames": [
+      "Soft white",
+      "Bottle green",
+      "Blue"
+    ]
+  },
+  {
+    "id": "032-solid-foundation",
+    "number": "032",
+    "name": "Solid Foundation",
+    "category": "Trust & professionalism",
+    "description": "Practical, stable, warm.",
+    "colours": [
+      "#E8E7E1",
+      "#313E43",
+      "#DC7F49"
+    ],
+    "colourNames": [
+      "Stone",
+      "Charcoal slate",
+      "Copper"
+    ]
+  },
+  {
+    "id": "033-steady-harbour",
+    "number": "033",
+    "name": "Steady Harbour",
+    "category": "Trust & professionalism",
+    "description": "Calm, reassuring, positive.",
+    "colours": [
+      "#DEEAF1",
+      "#193B63",
+      "#9CCB77"
+    ],
+    "colourNames": [
+      "Pale sky",
+      "Navy",
+      "Leaf green"
+    ]
+  },
+  {
+    "id": "034-trusted-gate",
+    "number": "034",
+    "name": "Trusted Gate",
+    "category": "Trust & professionalism",
+    "description": "Careful, attentive, composed.",
+    "colours": [
+      "#F7EDE7",
+      "#422D42",
+      "#D98160"
+    ],
+    "colourNames": [
+      "Ivory blush",
+      "Plum",
+      "Salmon"
+    ]
+  },
+  {
+    "id": "035-clear-waters",
+    "number": "035",
+    "name": "Clear Waters",
+    "category": "Trust & professionalism",
+    "description": "Clean, consistent, accessible.",
+    "colours": [
+      "#E0EFEF",
+      "#1E5A60",
+      "#487FE9"
+    ],
+    "colourNames": [
+      "Aqua mist",
+      "Teal",
+      "Cobalt"
+    ]
+  },
+  {
+    "id": "036-anchor-point",
+    "number": "036",
+    "name": "Anchor Point",
+    "category": "Trust & professionalism",
+    "description": "Capable, reliable, neat.",
+    "colours": [
+      "#F0F0F0",
+      "#252C35",
+      "#E3BA57"
+    ],
+    "colourNames": [
+      "White grey",
+      "Charcoal",
+      "Gold"
+    ]
+  },
+  {
+    "id": "037-mediterranean",
+    "number": "037",
+    "name": "Mediterranean",
+    "category": "Travel & global exploration",
+    "description": "Bright, open and full of discovery.",
+    "colours": [
+      "#F7EEDB",
+      "#17487A",
+      "#FFC900"
+    ],
+    "colourNames": [
+      "Sand cream",
+      "Mediterranean blue",
+      "Sunflower"
+    ]
+  },
+  {
+    "id": "038-world-atlas",
+    "number": "038",
+    "name": "World Atlas",
+    "category": "Travel & global exploration",
+    "description": "Assured, global and warmly inviting.",
+    "colours": [
+      "#F7F4EB",
+      "#0B464D",
+      "#F0B51F"
+    ],
+    "colourNames": [
+      "Atlas ivory",
+      "Dark teal",
+      "Sun gold"
+    ]
+  },
+  {
+    "id": "039-map-compass",
+    "number": "039",
+    "name": "Map & Compass",
+    "category": "Travel & global exploration",
+    "description": "Curious, confident and cosmopolitan.",
+    "colours": [
+      "#F0E6D9",
+      "#214D42",
+      "#B9406A"
+    ],
+    "colourNames": [
+      "Compass cream",
+      "Deep jade",
+      "Berry rose"
+    ]
+  },
+  {
+    "id": "040-new-routes",
+    "number": "040",
+    "name": "New Routes",
+    "category": "Travel & global exploration",
+    "description": "Contemporary, friendly and inventive.",
+    "colours": [
+      "#F4E9DC",
+      "#42345F",
+      "#41C7AE"
+    ],
+    "colourNames": [
+      "Pale almond",
+      "Deep violet",
+      "Bright aqua"
+    ]
+  },
+  {
+    "id": "041-desert-transit",
+    "number": "041",
+    "name": "Desert Transit",
+    "category": "Travel & global exploration",
+    "description": "Worldly, energetic and contemporary.",
+    "colours": [
+      "#F3DCC2",
+      "#3F2925",
+      "#2455F4"
+    ],
+    "colourNames": [
+      "Warm sand",
+      "Espresso",
+      "Electric blue"
+    ]
+  },
+  {
+    "id": "042-passport-stamp",
+    "number": "042",
+    "name": "Passport Stamp",
+    "category": "Travel & global exploration",
+    "description": "Curious, classic, international.",
+    "colours": [
+      "#F0E2CC",
+      "#203D5E",
+      "#D94A37"
+    ],
+    "colourNames": [
+      "Passport cream",
+      "Ink blue",
+      "Stamp red"
+    ]
+  },
+  {
+    "id": "043-atlas-blue",
+    "number": "043",
+    "name": "Atlas Blue",
+    "category": "Travel & global exploration",
+    "description": "Global, optimistic, open.",
+    "colours": [
+      "#CFE4F0",
+      "#214679",
+      "#EE8E36"
+    ],
+    "colourNames": [
+      "Air blue",
+      "Atlas navy",
+      "Apricot"
+    ]
+  },
+  {
+    "id": "044-beyond-borders",
+    "number": "044",
+    "name": "Beyond Borders",
+    "category": "Travel & global exploration",
+    "description": "Connected, versatile, friendly.",
+    "colours": [
+      "#F7E8DA",
+      "#2D4457",
+      "#58BDA3"
+    ],
+    "colourNames": [
+      "Sand",
+      "Blue slate",
+      "Aqua"
+    ]
+  },
+  {
+    "id": "045-compass-north",
+    "number": "045",
+    "name": "Compass North",
+    "category": "Travel & global exploration",
+    "description": "Exploratory, balanced, assured.",
+    "colours": [
+      "#E5EBE3",
+      "#374B45",
+      "#F1BA4F"
+    ],
+    "colourNames": [
+      "Pale sage",
+      "Deep mineral",
+      "Sun gold"
+    ]
+  },
+  {
+    "id": "046-wandering-world",
+    "number": "046",
+    "name": "Wandering World",
+    "category": "Travel & global exploration",
+    "description": "Curious, expressive, worldly.",
+    "colours": [
+      "#E8E4F2",
+      "#3C376D",
+      "#F2A52F"
+    ],
+    "colourNames": [
+      "Lavender",
+      "Indigo",
+      "Amber"
+    ]
+  },
+  {
+    "id": "047-voyage",
+    "number": "047",
+    "name": "Voyage",
+    "category": "Travel & global exploration",
+    "description": "Inviting, adventurous, global.",
+    "colours": [
+      "#DCEFE9",
+      "#163D51",
+      "#E6556A"
+    ],
+    "colourNames": [
+      "Sea mist",
+      "Deep ocean",
+      "Rose"
+    ]
+  },
+  {
+    "id": "048-terra-atlas",
+    "number": "048",
+    "name": "Terra Atlas",
+    "category": "Travel & global exploration",
+    "description": "Cultured, natural, open.",
+    "colours": [
+      "#F1E5CF",
+      "#5B3E2B",
+      "#3D9E95"
+    ],
+    "colourNames": [
+      "Parchment",
+      "Earth brown",
+      "Teal"
+    ]
+  },
+  {
+    "id": "049-alpine-electric",
+    "number": "049",
+    "name": "Alpine Electric",
+    "category": "Adventure & outdoors",
+    "description": "Active, outdoorsy and memorable.",
+    "colours": [
+      "#F4F1DC",
+      "#143B32",
+      "#D9F441"
+    ],
+    "colourNames": [
+      "Pale cream",
+      "Pine green",
+      "Electric lime"
+    ]
+  },
+  {
+    "id": "050-travel-bolder",
+    "number": "050",
+    "name": "Travel Bolder",
+    "category": "Adventure & outdoors",
+    "description": "Bold, youthful and adventurous.",
+    "colours": [
+      "#A8D7F7",
+      "#06193D",
+      "#F4F500"
+    ],
+    "colourNames": [
+      "Glacier blue",
+      "Midnight navy",
+      "Electric lemon"
+    ]
+  },
+  {
+    "id": "051-sunlit-safari",
+    "number": "051",
+    "name": "Sunlit Safari",
+    "category": "Adventure & outdoors",
+    "description": "Exploratory, warm and natural.",
+    "colours": [
+      "#F6ECCD",
+      "#39452A",
+      "#E66B28"
+    ],
+    "colourNames": [
+      "Pale sand",
+      "Olive",
+      "Burnt orange"
+    ]
+  },
+  {
+    "id": "052-summit-trail",
+    "number": "052",
+    "name": "Summit Trail",
+    "category": "Adventure & outdoors",
+    "description": "Brisk, determined and distinctive.",
+    "colours": [
+      "#E4EFF5",
+      "#263C50",
+      "#E63C2C"
+    ],
+    "colourNames": [
+      "Ice blue",
+      "Mountain slate",
+      "Signal red"
+    ]
+  },
+  {
+    "id": "053-trailhead",
+    "number": "053",
+    "name": "Trailhead",
+    "category": "Adventure & outdoors",
+    "description": "Energetic, rugged, fresh.",
+    "colours": [
+      "#EFF3D8",
+      "#234A30",
+      "#EF7237"
+    ],
+    "colourNames": [
+      "Lichen",
+      "Forest",
+      "Orange"
+    ]
+  },
+  {
+    "id": "054-base-camp",
+    "number": "054",
+    "name": "Base Camp",
+    "category": "Adventure & outdoors",
+    "description": "Adventurous, sturdy, daring.",
+    "colours": [
+      "#E8DFD0",
+      "#28372A",
+      "#FA5F3C"
+    ],
+    "colourNames": [
+      "Stone",
+      "Deep green",
+      "Vermilion"
+    ]
+  },
+  {
+    "id": "055-high-altitude",
+    "number": "055",
+    "name": "High Altitude",
+    "category": "Adventure & outdoors",
+    "description": "Brisk, bold, spirited.",
+    "colours": [
+      "#D8EBF4",
+      "#3C4771",
+      "#D5E449"
+    ],
+    "colourNames": [
+      "Mountain mist",
+      "Indigo",
+      "Lime"
+    ]
+  },
+  {
+    "id": "056-canyon-trek",
+    "number": "056",
+    "name": "Canyon Trek",
+    "category": "Adventure & outdoors",
+    "description": "Warm, wild, exploratory.",
+    "colours": [
+      "#F7DFC6",
+      "#74392B",
+      "#157FA0"
+    ],
+    "colourNames": [
+      "Sandstone",
+      "Canyon red",
+      "Blue"
+    ]
+  },
+  {
+    "id": "057-glacial-route",
+    "number": "057",
+    "name": "Glacial Route",
+    "category": "Adventure & outdoors",
+    "description": "Crisp, energetic, outdoorsy.",
+    "colours": [
+      "#DDF4FA",
+      "#174855",
+      "#B5F234"
+    ],
+    "colourNames": [
+      "Glacier",
+      "Deep teal",
+      "Lime"
+    ]
+  },
+  {
+    "id": "058-outland",
+    "number": "058",
+    "name": "Outland",
+    "category": "Adventure & outdoors",
+    "description": "Resilient, earthy, lively.",
+    "colours": [
+      "#EDE0C1",
+      "#4B482C",
+      "#F6BF20"
+    ],
+    "colourNames": [
+      "Khaki",
+      "Deep olive",
+      "Yellow"
+    ]
+  },
+  {
+    "id": "059-peakline",
+    "number": "059",
+    "name": "Peakline",
+    "category": "Adventure & outdoors",
+    "description": "Brave, active, modern.",
+    "colours": [
+      "#F0EDE8",
+      "#282F3F",
+      "#F95275"
+    ],
+    "colourNames": [
+      "Chalk",
+      "Mountain graphite",
+      "Pink"
+    ]
+  },
+  {
+    "id": "060-dune-expedition",
+    "number": "060",
+    "name": "Dune Expedition",
+    "category": "Adventure & outdoors",
+    "description": "Adventurous, grounded, warm.",
+    "colours": [
+      "#F2D6A9",
+      "#5B392F",
+      "#C34628"
+    ],
+    "colourNames": [
+      "Dune",
+      "Clay brown",
+      "Rust"
+    ]
+  },
+  {
+    "id": "061-golden-hour",
+    "number": "061",
+    "name": "Golden Hour",
+    "category": "Hospitality & resorts",
+    "description": "Comforting, cheerful and familiar.",
+    "colours": [
+      "#FFF2D9",
+      "#5C3026",
+      "#E79024"
+    ],
+    "colourNames": [
+      "Honey cream",
+      "Chestnut",
+      "Amber"
+    ]
+  },
+  {
+    "id": "062-terra-holiday",
+    "number": "062",
+    "name": "Terra Holiday",
+    "category": "Hospitality & resorts",
+    "description": "Personal, grounded and inviting.",
+    "colours": [
+      "#F6E7DA",
+      "#7E3F32",
+      "#E7AB4C"
+    ],
+    "colourNames": [
+      "Warm beige",
+      "Terracotta",
+      "Golden ochre"
+    ]
+  },
+  {
+    "id": "063-cinnamon-bay",
+    "number": "063",
+    "name": "Cinnamon Bay",
+    "category": "Hospitality & resorts",
+    "description": "Gentle, intimate and refined.",
+    "colours": [
+      "#F5E5DB",
+      "#723D43",
+      "#D8A541"
+    ],
+    "colourNames": [
+      "Oat pink",
+      "Cinnamon rose",
+      "Golden tan"
+    ]
+  },
+  {
+    "id": "064-courtyard",
+    "number": "064",
+    "name": "Courtyard",
+    "category": "Hospitality & resorts",
+    "description": "Welcoming, gracious, natural.",
+    "colours": [
+      "#F2E9D9",
+      "#39533C",
+      "#B79461"
+    ],
+    "colourNames": [
+      "Linen",
+      "Garden green",
+      "Tan"
+    ]
+  },
+  {
+    "id": "065-lobby-light",
+    "number": "065",
+    "name": "Lobby Light",
+    "category": "Hospitality & resorts",
+    "description": "Warm, considered, elegant.",
+    "colours": [
+      "#F8E9E3",
+      "#4D4142",
+      "#C9906D"
+    ],
+    "colourNames": [
+      "Blush ivory",
+      "Cocoa grey",
+      "Copper"
+    ]
+  },
+  {
+    "id": "066-villa-retreat",
+    "number": "066",
+    "name": "Villa Retreat",
+    "category": "Hospitality & resorts",
+    "description": "Restful, personal, refined.",
+    "colours": [
+      "#E8F0E3",
+      "#496357",
+      "#D4B392"
+    ],
+    "colourNames": [
+      "Ivory sage",
+      "Cypress",
+      "Driftwood"
+    ]
+  },
+  {
+    "id": "067-palm-house",
+    "number": "067",
+    "name": "Palm House",
+    "category": "Hospitality & resorts",
+    "description": "Comfortable, tropical, sunny.",
+    "colours": [
+      "#F5E8CF",
+      "#285344",
+      "#EBAF42"
+    ],
+    "colourNames": [
+      "Cream",
+      "Palm green",
+      "Amber"
+    ]
+  },
+  {
+    "id": "068-maison-sol",
+    "number": "068",
+    "name": "Maison Sol",
+    "category": "Hospitality & resorts",
+    "description": "Intimate, gentle, stylish.",
+    "colours": [
+      "#F9F2DF",
+      "#5B434D",
+      "#E8A895"
+    ],
+    "colourNames": [
+      "Ivory",
+      "Plum brown",
+      "Peach"
+    ]
+  },
+  {
+    "id": "069-garden-stay",
+    "number": "069",
+    "name": "Garden Stay",
+    "category": "Hospitality & resorts",
+    "description": "Relaxed, welcoming, natural.",
+    "colours": [
+      "#E4EDD6",
+      "#315348",
+      "#D18854"
+    ],
+    "colourNames": [
+      "Leaf mist",
+      "Moss",
+      "Terracotta"
+    ]
+  },
+  {
+    "id": "070-suite-sea",
+    "number": "070",
+    "name": "Suite & Sea",
+    "category": "Hospitality & resorts",
+    "description": "Premium, calm, comfortable.",
+    "colours": [
+      "#DBEFF1",
+      "#304B58",
+      "#C3A875"
+    ],
+    "colourNames": [
+      "Sea spray",
+      "Slate",
+      "Sand gold"
+    ]
+  },
+  {
+    "id": "071-boutique-lodge",
+    "number": "071",
+    "name": "Boutique Lodge",
+    "category": "Hospitality & resorts",
+    "description": "Personal, warm, grounded.",
+    "colours": [
+      "#ECE1D5",
+      "#574638",
+      "#799A6B"
+    ],
+    "colourNames": [
+      "Oat linen",
+      "Walnut",
+      "Sage"
+    ]
+  },
+  {
+    "id": "072-evening-terrace",
+    "number": "072",
+    "name": "Evening Terrace",
+    "category": "Hospitality & resorts",
+    "description": "Cosy, refined, inviting.",
+    "colours": [
+      "#F3DFCF",
+      "#563B57",
+      "#F4BE5F"
+    ],
+    "colourNames": [
+      "Peach cream",
+      "Plum",
+      "Candle gold"
+    ]
+  },
+  {
+    "id": "073-coral-cream",
+    "number": "073",
+    "name": "Coral & Cream",
+    "category": "Family & leisure",
+    "description": "Simple, expressive and upbeat.",
+    "colours": [
+      "#F3EEE9",
+      "#171717",
+      "#FA7D0B"
+    ],
+    "colourNames": [
+      "Warm ivory",
+      "Charcoal",
+      "Vibrant orange"
+    ]
+  },
+  {
+    "id": "074-peach-coast",
+    "number": "074",
+    "name": "Peach Coast",
+    "category": "Family & leisure",
+    "description": "Friendly, refreshing and warm.",
+    "colours": [
+      "#FFE2D4",
+      "#2D4C58",
+      "#F45E45"
+    ],
+    "colourNames": [
+      "Soft peach",
+      "Deep slate",
+      "Vermilion"
+    ]
+  },
+  {
+    "id": "075-playful-getaway",
+    "number": "075",
+    "name": "Playful Getaway",
+    "category": "Family & leisure",
+    "description": "Happy, friendly, energetic.",
+    "colours": [
+      "#FFF2D4",
+      "#375583",
+      "#44B99C"
+    ],
+    "colourNames": [
+      "Vanilla",
+      "Blue",
+      "Fresh mint"
+    ]
+  },
+  {
+    "id": "076-together",
+    "number": "076",
+    "name": "Together",
+    "category": "Family & leisure",
+    "description": "Warm, playful, inclusive.",
+    "colours": [
+      "#F8EBDF",
+      "#654F68",
+      "#FF9D67"
+    ],
+    "colourNames": [
+      "Cream",
+      "Plum grey",
+      "Peach"
+    ]
+  },
+  {
+    "id": "077-sunny-days",
+    "number": "077",
+    "name": "Sunny Days",
+    "category": "Family & leisure",
+    "description": "Bright, easygoing, cheerful.",
+    "colours": [
+      "#EAF3D8",
+      "#255B63",
+      "#FFD04A"
+    ],
+    "colourNames": [
+      "Lemon mist",
+      "Teal",
+      "Yellow"
+    ]
+  },
+  {
+    "id": "078-holiday-club",
+    "number": "078",
+    "name": "Holiday Club",
+    "category": "Family & leisure",
+    "description": "Friendly, fun, colourful.",
+    "colours": [
+      "#DDEEFF",
+      "#464078",
+      "#FF7E67"
+    ],
+    "colourNames": [
+      "Sky blue",
+      "Indigo",
+      "Coral"
+    ]
+  },
+  {
+    "id": "079-picnic",
+    "number": "079",
+    "name": "Picnic",
+    "category": "Family & leisure",
+    "description": "Fresh, sociable, warm.",
+    "colours": [
+      "#F8E1DC",
+      "#2D5D49",
+      "#E9BA38"
+    ],
+    "colourNames": [
+      "Soft rose",
+      "Green",
+      "Yellow"
+    ]
+  },
+  {
+    "id": "080-weekend",
+    "number": "080",
+    "name": "Weekend",
+    "category": "Family & leisure",
+    "description": "Gentle, optimistic, flexible.",
+    "colours": [
+      "#F3E9F6",
+      "#314E74",
+      "#EDAD50"
+    ],
+    "colourNames": [
+      "Lilac mist",
+      "Navy",
+      "Amber"
+    ]
+  },
+  {
+    "id": "081-happy-trails",
+    "number": "081",
+    "name": "Happy Trails",
+    "category": "Family & leisure",
+    "description": "Lighthearted, active, approachable.",
+    "colours": [
+      "#E8F4ED",
+      "#276247",
+      "#F58B38"
+    ],
+    "colourNames": [
+      "Mint",
+      "Deep green",
+      "Orange"
+    ]
+  },
+  {
+    "id": "082-togetherness",
+    "number": "082",
+    "name": "Togetherness",
+    "category": "Family & leisure",
+    "description": "Loving, calm, welcoming.",
+    "colours": [
+      "#FFF0E1",
+      "#643A45",
+      "#93CECE"
+    ],
+    "colourNames": [
+      "Peach cream",
+      "Berry",
+      "Aqua"
+    ]
+  },
+  {
+    "id": "083-joyride",
+    "number": "083",
+    "name": "Joyride",
+    "category": "Family & leisure",
+    "description": "Playful, confident, bright.",
+    "colours": [
+      "#EBF0FD",
+      "#2B497F",
+      "#E34D76"
+    ],
+    "colourNames": [
+      "Powder sky",
+      "Blue",
+      "Raspberry"
+    ]
+  },
+  {
+    "id": "084-little-escapes",
+    "number": "084",
+    "name": "Little Escapes",
+    "category": "Family & leisure",
+    "description": "Gentle, fun, relaxed.",
+    "colours": [
+      "#F9F5D6",
+      "#466748",
+      "#EC8DA9"
+    ],
+    "colourNames": [
+      "Pale yellow",
+      "Green",
+      "Pink"
+    ]
+  },
+  {
+    "id": "085-citrus-street",
+    "number": "085",
+    "name": "Citrus Street",
+    "category": "Budget & value",
+    "description": "Fast-moving, upbeat and friendly.",
+    "colours": [
+      "#F5F8E4",
+      "#304158",
+      "#FF7500"
+    ],
+    "colourNames": [
+      "Lemon mist",
+      "Slate blue",
+      "Bright orange"
+    ]
+  },
+  {
+    "id": "086-city-break",
+    "number": "086",
+    "name": "City Break",
+    "category": "Budget & value",
+    "description": "Direct, playful and urban.",
+    "colours": [
+      "#F8F5F0",
+      "#232323",
+      "#FF3B46"
+    ],
+    "colourNames": [
+      "Chalk",
+      "Black",
+      "Scarlet"
+    ]
+  },
+  {
+    "id": "087-smart-fare",
+    "number": "087",
+    "name": "Smart Fare",
+    "category": "Budget & value",
+    "description": "Straightforward, accessible, lively.",
+    "colours": [
+      "#F5F6E5",
+      "#363F39",
+      "#F4BE24"
+    ],
+    "colourNames": [
+      "Pale cream",
+      "Dark forest grey",
+      "Gold"
+    ]
+  },
+  {
+    "id": "088-easy-ticket",
+    "number": "088",
+    "name": "Easy Ticket",
+    "category": "Budget & value",
+    "description": "Clear, fresh, practical.",
+    "colours": [
+      "#E7F2FA",
+      "#22608C",
+      "#57C9A4"
+    ],
+    "colourNames": [
+      "Ice blue",
+      "Blue",
+      "Mint"
+    ]
+  },
+  {
+    "id": "089-good-deal",
+    "number": "089",
+    "name": "Good Deal",
+    "category": "Budget & value",
+    "description": "Direct, energetic, approachable.",
+    "colours": [
+      "#F5E9DF",
+      "#3C4B5A",
+      "#EB6739"
+    ],
+    "colourNames": [
+      "Ivory",
+      "Slate",
+      "Orange"
+    ]
+  },
+  {
+    "id": "090-value-route",
+    "number": "090",
+    "name": "Value Route",
+    "category": "Budget & value",
+    "description": "Practical, fresh, optimistic.",
+    "colours": [
+      "#E4F2EB",
+      "#2A5143",
+      "#95D82F"
+    ],
+    "colourNames": [
+      "Mint",
+      "Green",
+      "Lime"
+    ]
+  },
+  {
+    "id": "091-simple-stay",
+    "number": "091",
+    "name": "Simple Stay",
+    "category": "Budget & value",
+    "description": "Warm, honest, accessible.",
+    "colours": [
+      "#F1E8DA",
+      "#514034",
+      "#4D9DC4"
+    ],
+    "colourNames": [
+      "Sand",
+      "Brown",
+      "Sky blue"
+    ]
+  },
+  {
+    "id": "092-easy-escape",
+    "number": "092",
+    "name": "Easy Escape",
+    "category": "Budget & value",
+    "description": "Cheerful, simple, flexible.",
+    "colours": [
+      "#F6E1D9",
+      "#393B67",
+      "#FFC84A"
+    ],
+    "colourNames": [
+      "Peach",
+      "Indigo",
+      "Yellow"
+    ]
+  },
+  {
+    "id": "093-everyday-journey",
+    "number": "093",
+    "name": "Everyday Journey",
+    "category": "Budget & value",
+    "description": "Clear, useful, unfussy.",
+    "colours": [
+      "#E9ECF0",
+      "#343D4B",
+      "#D7AE2E"
+    ],
+    "colourNames": [
+      "Light grey",
+      "Graphite",
+      "Golden yellow"
+    ]
+  },
+  {
+    "id": "094-light-fare",
+    "number": "094",
+    "name": "Light Fare",
+    "category": "Budget & value",
+    "description": "Friendly, bright, affordable-feeling.",
+    "colours": [
+      "#DFEFEF",
+      "#215C5B",
+      "#F28BAD"
+    ],
+    "colourNames": [
+      "Sea mist",
+      "Teal",
+      "Rose"
+    ]
+  },
+  {
+    "id": "095-budget-breeze",
+    "number": "095",
+    "name": "Budget Breeze",
+    "category": "Budget & value",
+    "description": "Optimistic, inviting, simple.",
+    "colours": [
+      "#F6ECC6",
+      "#375E89",
+      "#E85D59"
+    ],
+    "colourNames": [
+      "Butter cream",
+      "Blue",
+      "Coral"
+    ]
+  },
+  {
+    "id": "096-quick-escape",
+    "number": "096",
+    "name": "Quick Escape",
+    "category": "Budget & value",
+    "description": "Fun, fresh, accessible.",
+    "colours": [
+      "#E8E4F4",
+      "#4E3669",
+      "#AADC52"
+    ],
+    "colourNames": [
+      "Lavender",
+      "Plum",
+      "Lime"
+    ]
+  },
+  {
+    "id": "097-blush-voyage",
+    "number": "097",
+    "name": "Blush Voyage",
+    "category": "Romantic & honeymoon",
+    "description": "Romantic, warm, refined.",
+    "colours": [
+      "#F7E4E6",
+      "#6A304D",
+      "#D8A36A"
+    ],
+    "colourNames": [
+      "Blush",
+      "Wine",
+      "Champagne"
+    ]
+  },
+  {
+    "id": "098-moonlit-cove",
+    "number": "098",
+    "name": "Moonlit Cove",
+    "category": "Romantic & honeymoon",
+    "description": "Dreamy, intimate, gentle.",
+    "colours": [
+      "#E9E6F5",
+      "#343052",
+      "#E49BB3"
+    ],
+    "colourNames": [
+      "Lavender",
+      "Midnight plum",
+      "Rose"
+    ]
+  },
+  {
+    "id": "099-rose-garden",
+    "number": "099",
+    "name": "Rose Garden",
+    "category": "Romantic & honeymoon",
+    "description": "Natural, tender, calm.",
+    "colours": [
+      "#E6EBDD",
+      "#385345",
+      "#D97F8E"
+    ],
+    "colourNames": [
+      "Pale sage",
+      "Deep green",
+      "Rose"
+    ]
+  },
+  {
+    "id": "100-sunset-promise",
+    "number": "100",
+    "name": "Sunset Promise",
+    "category": "Romantic & honeymoon",
+    "description": "Warm, affectionate, glowing.",
+    "colours": [
+      "#F9E2D6",
+      "#6B3B42",
+      "#F0AE6F"
+    ],
+    "colourNames": [
+      "Peach",
+      "Burgundy",
+      "Apricot"
+    ]
+  },
+  {
+    "id": "101-honeymoon-blue",
+    "number": "101",
+    "name": "Honeymoon Blue",
+    "category": "Romantic & honeymoon",
+    "description": "Calm, intimate, elegant.",
+    "colours": [
+      "#E2ECF5",
+      "#294967",
+      "#DC8D93"
+    ],
+    "colourNames": [
+      "Sky mist",
+      "Deep blue",
+      "Dusty rose"
+    ]
+  },
+  {
+    "id": "102-secret-garden",
+    "number": "102",
+    "name": "Secret Garden",
+    "category": "Romantic & honeymoon",
+    "description": "Soft, enchanting, refined.",
+    "colours": [
+      "#F2E9D8",
+      "#4A424D",
+      "#BD93D4"
+    ],
+    "colourNames": [
+      "Cream",
+      "Plum slate",
+      "Lilac"
+    ]
+  },
+  {
+    "id": "103-serene-romance",
+    "number": "103",
+    "name": "Serene Romance",
+    "category": "Romantic & honeymoon",
+    "description": "Gentle, relaxed, balanced.",
+    "colours": [
+      "#F3E2E8",
+      "#5D4357",
+      "#78B6A5"
+    ],
+    "colourNames": [
+      "Powder rose",
+      "Plum",
+      "Jade"
+    ]
+  },
+  {
+    "id": "104-love-notes",
+    "number": "104",
+    "name": "Love Notes",
+    "category": "Romantic & honeymoon",
+    "description": "Expressive, intimate, elegant.",
+    "colours": [
+      "#F7F0E8",
+      "#5B2630",
+      "#C85B70"
+    ],
+    "colourNames": [
+      "Warm ivory",
+      "Oxblood",
+      "Raspberry"
+    ]
+  },
+  {
+    "id": "105-golden-vow",
+    "number": "105",
+    "name": "Golden Vow",
+    "category": "Romantic & honeymoon",
+    "description": "Celebratory, classic, warm.",
+    "colours": [
+      "#F5E7CB",
+      "#53464E",
+      "#D1A257"
+    ],
+    "colourNames": [
+      "Champagne",
+      "Deep mauve",
+      "Gold"
+    ]
+  },
+  {
+    "id": "106-lavender-side",
+    "number": "106",
+    "name": "Lavender Side",
+    "category": "Romantic & honeymoon",
+    "description": "Dreamy, stylish, romantic.",
+    "colours": [
+      "#F0EAF4",
+      "#4B345A",
+      "#EAA98B"
+    ],
+    "colourNames": [
+      "Lilac white",
+      "Plum",
+      "Peach"
+    ]
+  },
+  {
+    "id": "107-pearl-retreat",
+    "number": "107",
+    "name": "Pearl Retreat",
+    "category": "Romantic & honeymoon",
+    "description": "Quiet, elegant, tender.",
+    "colours": [
+      "#F1EFE9",
+      "#36505C",
+      "#D6A5A6"
+    ],
+    "colourNames": [
+      "Pearl",
+      "Blue slate",
+      "Blush"
+    ]
+  },
+  {
+    "id": "108-amber-twilight",
+    "number": "108",
+    "name": "Amber Twilight",
+    "category": "Romantic & honeymoon",
+    "description": "Cosy, personal, warm.",
+    "colours": [
+      "#EADCD0",
+      "#3A344A",
+      "#D88E53"
+    ],
+    "colourNames": [
+      "Oat",
+      "Night plum",
+      "Amber"
+    ]
+  },
+  {
+    "id": "109-coastal-coral",
+    "number": "109",
+    "name": "Coastal Coral",
+    "category": "Beach & island",
+    "description": "Warm, trustworthy and lively.",
+    "colours": [
+      "#FFF0E9",
+      "#173F45",
+      "#F56173"
+    ],
+    "colourNames": [
+      "Shell pink",
+      "Blue-green",
+      "Coral rose"
+    ]
+  },
+  {
+    "id": "110-island-escape",
+    "number": "110",
+    "name": "Island Escape",
+    "category": "Beach & island",
+    "description": "Relaxed, tropical and fun.",
+    "colours": [
+      "#CDEFE5",
+      "#2B5560",
+      "#FF8059"
+    ],
+    "colourNames": [
+      "Lagoon mint",
+      "Ocean slate",
+      "Papaya"
+    ]
+  },
+  {
+    "id": "111-wild-coast",
+    "number": "111",
+    "name": "Wild Coast",
+    "category": "Beach & island",
+    "description": "Exploratory, breezy and alive.",
+    "colours": [
+      "#E5DCC5",
+      "#1D4549",
+      "#BAE34A"
+    ],
+    "colourNames": [
+      "Driftwood",
+      "Deep coastal teal",
+      "Fresh lime"
+    ]
+  },
+  {
+    "id": "112-tropic-pulse",
+    "number": "112",
+    "name": "Tropic Pulse",
+    "category": "Beach & island",
+    "description": "Fresh, playful and outgoing.",
+    "colours": [
+      "#F3E8CE",
+      "#005B5B",
+      "#FF465E"
+    ],
+    "colourNames": [
+      "Pale sand",
+      "Tropical teal",
+      "Watermelon"
+    ]
+  },
+  {
+    "id": "113-lagoon-day",
+    "number": "113",
+    "name": "Lagoon Day",
+    "category": "Beach & island",
+    "description": "Breezy, vibrant, sunny.",
+    "colours": [
+      "#D3F2E8",
+      "#075F78",
+      "#FFC44D"
+    ],
+    "colourNames": [
+      "Lagoon mint",
+      "Deep aqua",
+      "Gold"
+    ]
+  },
+  {
+    "id": "114-seaside",
+    "number": "114",
+    "name": "Seaside",
+    "category": "Beach & island",
+    "description": "Fresh, restful, warm.",
+    "colours": [
+      "#E9F3FA",
+      "#286B8E",
+      "#DF996C"
+    ],
+    "colourNames": [
+      "Sea mist",
+      "Ocean blue",
+      "Peach"
+    ]
+  },
+  {
+    "id": "115-palm-tide",
+    "number": "115",
+    "name": "Palm & Tide",
+    "category": "Beach & island",
+    "description": "Tropical, warm, lively.",
+    "colours": [
+      "#F5EDCF",
+      "#176153",
+      "#F5764E"
+    ],
+    "colourNames": [
+      "Sand",
+      "Palm green",
+      "Coral"
+    ]
+  },
+  {
+    "id": "116-waterline",
+    "number": "116",
+    "name": "Waterline",
+    "category": "Beach & island",
+    "description": "Fresh, active, breezy.",
+    "colours": [
+      "#CBEAF0",
+      "#224B65",
+      "#8AD24F"
+    ],
+    "colourNames": [
+      "Aqua ice",
+      "Ocean slate",
+      "Lime"
+    ]
+  },
+  {
+    "id": "117-reef-holiday",
+    "number": "117",
+    "name": "Reef Holiday",
+    "category": "Beach & island",
+    "description": "Bright, expressive, relaxed.",
+    "colours": [
+      "#DCEEE9",
+      "#116B6A",
+      "#F870A0"
+    ],
+    "colourNames": [
+      "Seafoam",
+      "Blue teal",
+      "Reef pink"
+    ]
+  },
+  {
+    "id": "118-sun-surf",
+    "number": "118",
+    "name": "Sun & Surf",
+    "category": "Beach & island",
+    "description": "Sunny, bold, carefree.",
+    "colours": [
+      "#FFEACC",
+      "#234074",
+      "#E95F37"
+    ],
+    "colourNames": [
+      "Pale gold",
+      "Surf navy",
+      "Orange"
+    ]
+  },
+  {
+    "id": "119-saltwater",
+    "number": "119",
+    "name": "Saltwater",
+    "category": "Beach & island",
+    "description": "Calm, natural, coastal.",
+    "colours": [
+      "#E3EFF1",
+      "#20515E",
+      "#C5A777"
+    ],
+    "colourNames": [
+      "Sea spray",
+      "Deep blue green",
+      "Sand"
+    ]
+  },
+  {
+    "id": "120-island-market",
+    "number": "120",
+    "name": "Island Market",
+    "category": "Beach & island",
+    "description": "Lively, tropical, colourful.",
+    "colours": [
+      "#F7DDD4",
+      "#4A3D69",
+      "#2CD0B3"
+    ],
+    "colourNames": [
+      "Soft coral",
+      "Plum",
+      "Turquoise"
+    ]
+  },
+  {
+    "id": "121-saffron-journey",
+    "number": "121",
+    "name": "Saffron Journey",
+    "category": "Culture & heritage",
+    "description": "Celebratory, rich and welcoming.",
+    "colours": [
+      "#F7EBD0",
+      "#32284D",
+      "#E9A11C"
+    ],
+    "colourNames": [
+      "Ivory",
+      "Deep plum",
+      "Saffron"
+    ]
+  },
+  {
+    "id": "122-old-city",
+    "number": "122",
+    "name": "Old City",
+    "category": "Culture & heritage",
+    "description": "Historic, rich, inviting.",
+    "colours": [
+      "#F1E3CE",
+      "#713C30",
+      "#2B838B"
+    ],
+    "colourNames": [
+      "Parchment",
+      "Brick",
+      "Teal"
+    ]
+  },
+  {
+    "id": "123-indigo-craft",
+    "number": "123",
+    "name": "Indigo Craft",
+    "category": "Culture & heritage",
+    "description": "Crafted, cultural, warm.",
+    "colours": [
+      "#E8E5D6",
+      "#273B70",
+      "#DB8949"
+    ],
+    "colourNames": [
+      "Cotton",
+      "Indigo",
+      "Terracotta"
+    ]
+  },
+  {
+    "id": "124-marigold-trail",
+    "number": "124",
+    "name": "Marigold Trail",
+    "category": "Culture & heritage",
+    "description": "Festive, vivid, welcoming.",
+    "colours": [
+      "#F9E5C0",
+      "#78352A",
+      "#F5AD20"
+    ],
+    "colourNames": [
+      "Cream",
+      "Deep clay",
+      "Marigold"
+    ]
+  },
+  {
+    "id": "125-mosaic",
+    "number": "125",
+    "name": "Mosaic",
+    "category": "Culture & heritage",
+    "description": "Artful, expressive, worldly.",
+    "colours": [
+      "#E2EEE8",
+      "#3D4E62",
+      "#CF5880"
+    ],
+    "colourNames": [
+      "Pale jade",
+      "Slate blue",
+      "Berry"
+    ]
+  },
+  {
+    "id": "126-palace-courtyard",
+    "number": "126",
+    "name": "Palace Courtyard",
+    "category": "Culture & heritage",
+    "description": "Grand, cultured, timeless.",
+    "colours": [
+      "#EFE1CB",
+      "#4A364A",
+      "#BCA24D"
+    ],
+    "colourNames": [
+      "Linen",
+      "Royal plum",
+      "Old gold"
+    ]
+  },
+  {
+    "id": "127-bazaars",
+    "number": "127",
+    "name": "Bazaars",
+    "category": "Culture & heritage",
+    "description": "Colourful, curious, vibrant.",
+    "colours": [
+      "#F6E2D3",
+      "#1C5658",
+      "#D76F30"
+    ],
+    "colourNames": [
+      "Peach cream",
+      "Teal",
+      "Burnt orange"
+    ]
+  },
+  {
+    "id": "128-caravan",
+    "number": "128",
+    "name": "Caravan",
+    "category": "Culture & heritage",
+    "description": "Earthy, storied, adventurous.",
+    "colours": [
+      "#EBCFB1",
+      "#573F2D",
+      "#35899F"
+    ],
+    "colourNames": [
+      "Dune",
+      "Walnut",
+      "Sky teal"
+    ]
+  },
+  {
+    "id": "129-indigo-rose",
+    "number": "129",
+    "name": "Indigo & Rose",
+    "category": "Culture & heritage",
+    "description": "Artistic, heritage-inspired, refined.",
+    "colours": [
+      "#F0E1E0",
+      "#31416E",
+      "#C45168"
+    ],
+    "colourNames": [
+      "Cotton pink",
+      "Indigo",
+      "Rose"
+    ]
+  },
+  {
+    "id": "130-temple-stone",
+    "number": "130",
+    "name": "Temple Stone",
+    "category": "Culture & heritage",
+    "description": "Grounded, historic, warm.",
+    "colours": [
+      "#E5D9BF",
+      "#4A4E3F",
+      "#DB7448"
+    ],
+    "colourNames": [
+      "Sandstone",
+      "Dark olive grey",
+      "Clay"
+    ]
+  },
+  {
+    "id": "131-festival",
+    "number": "131",
+    "name": "Festival",
+    "category": "Culture & heritage",
+    "description": "Celebratory, colourful, cultured.",
+    "colours": [
+      "#F4E9D2",
+      "#5B2856",
+      "#3CAEA3"
+    ],
+    "colourNames": [
+      "Ivory",
+      "Deep magenta",
+      "Jade"
+    ]
+  },
+  {
+    "id": "132-craft-passport",
+    "number": "132",
+    "name": "Craft Passport",
+    "category": "Culture & heritage",
+    "description": "Handcrafted, grounded, bold.",
+    "colours": [
+      "#E9E1CB",
+      "#344F40",
+      "#CA5452"
+    ],
+    "colourNames": [
+      "Natural linen",
+      "Forest",
+      "Oxide red"
+    ]
+  },
+  {
+    "id": "133-forest-path",
+    "number": "133",
+    "name": "Forest Path",
+    "category": "Eco & nature",
+    "description": "Natural, adventurous and warm.",
+    "colours": [
+      "#E4F0D8",
+      "#143C2B",
+      "#F59E27"
+    ],
+    "colourNames": [
+      "Pale leaf",
+      "Forest green",
+      "Marigold"
+    ]
+  },
+  {
+    "id": "134-evergreen",
+    "number": "134",
+    "name": "Evergreen",
+    "category": "Eco & nature",
+    "description": "Restful, balanced and fresh.",
+    "colours": [
+      "#E3F4E8",
+      "#005142",
+      "#EA7051"
+    ],
+    "colourNames": [
+      "Soft mint",
+      "Emerald",
+      "Clay coral"
+    ]
+  },
+  {
+    "id": "135-meadow-sky",
+    "number": "135",
+    "name": "Meadow & Sky",
+    "category": "Eco & nature",
+    "description": "Unhurried, outdoorsy and balanced.",
+    "colours": [
+      "#ECF0D6",
+      "#44572C",
+      "#4481CD"
+    ],
+    "colourNames": [
+      "Pale meadow",
+      "Olive green",
+      "Clear blue"
+    ]
+  },
+  {
+    "id": "136-mountain-fern",
+    "number": "136",
+    "name": "Mountain Fern",
+    "category": "Eco & nature",
+    "description": "Quiet, grounded and distinctive.",
+    "colours": [
+      "#DAE9DE",
+      "#243D37",
+      "#E7C654"
+    ],
+    "colourNames": [
+      "Fern mist",
+      "Dark pine",
+      "Buttercup"
+    ]
+  },
+  {
+    "id": "137-rainforest",
+    "number": "137",
+    "name": "Rainforest",
+    "category": "Eco & nature",
+    "description": "Vibrant, bracing and bold.",
+    "colours": [
+      "#DEF0E5",
+      "#003B2F",
+      "#F21D24"
+    ],
+    "colourNames": [
+      "Mint white",
+      "Deep emerald",
+      "Crimson"
+    ]
+  },
+  {
+    "id": "138-wildflower",
+    "number": "138",
+    "name": "Wildflower",
+    "category": "Eco & nature",
+    "description": "Natural, expressive, gentle.",
+    "colours": [
+      "#F2EAD1",
+      "#37543D",
+      "#C58ED2"
+    ],
+    "colourNames": [
+      "Pale ochre",
+      "Forest",
+      "Orchid"
+    ]
+  },
+  {
+    "id": "139-green-ridge",
+    "number": "139",
+    "name": "Green Ridge",
+    "category": "Eco & nature",
+    "description": "Grounded, fresh, adventurous.",
+    "colours": [
+      "#DCE8C9",
+      "#3E5835",
+      "#F0A447"
+    ],
+    "colourNames": [
+      "Leaf",
+      "Deep olive",
+      "Amber"
+    ]
+  },
+  {
+    "id": "140-river-valley",
+    "number": "140",
+    "name": "River Valley",
+    "category": "Eco & nature",
+    "description": "Restful, lively, connected.",
+    "colours": [
+      "#D9EEE9",
+      "#23575C",
+      "#8ACD84"
+    ],
+    "colourNames": [
+      "River mist",
+      "Teal",
+      "Spring green"
+    ]
+  },
+  {
+    "id": "141-botanical",
+    "number": "141",
+    "name": "Botanical",
+    "category": "Eco & nature",
+    "description": "Organic, balanced, refined.",
+    "colours": [
+      "#F0EFE4",
+      "#355346",
+      "#D0A45C"
+    ],
+    "colourNames": [
+      "Ivory",
+      "Leaf green",
+      "Wheat"
+    ]
+  },
+  {
+    "id": "142-earth-sky",
+    "number": "142",
+    "name": "Earth & Sky",
+    "category": "Eco & nature",
+    "description": "Natural, spacious, warm.",
+    "colours": [
+      "#EBE2CD",
+      "#5C4B38",
+      "#559FCA"
+    ],
+    "colourNames": [
+      "Cream sand",
+      "Earth",
+      "Sky"
+    ]
+  },
+  {
+    "id": "143-pine-berry",
+    "number": "143",
+    "name": "Pine & Berry",
+    "category": "Eco & nature",
+    "description": "Rich, fresh, distinctive.",
+    "colours": [
+      "#E4EDD9",
+      "#204B38",
+      "#B85270"
+    ],
+    "colourNames": [
+      "Pine mist",
+      "Evergreen",
+      "Berry"
+    ]
+  },
+  {
+    "id": "144-moss-trail",
+    "number": "144",
+    "name": "Moss Trail",
+    "category": "Eco & nature",
+    "description": "Earthy, adventurous, warm.",
+    "colours": [
+      "#E3E6CF",
+      "#494D30",
+      "#E0774E"
+    ],
+    "colourNames": [
+      "Moss pale",
+      "Dark olive",
+      "Clay"
+    ]
+  },
+  {
+    "id": "145-departure-lounge",
+    "number": "145",
+    "name": "Departure Lounge",
+    "category": "Youth & modern",
+    "description": "Expressive, youthful and daring.",
+    "colours": [
+      "#E9E2FF",
+      "#35006F",
+      "#F000D6"
+    ],
+    "colourNames": [
+      "Pale lavender",
+      "Deep purple",
+      "Neon magenta"
+    ]
+  },
+  {
+    "id": "146-electric-postcard",
+    "number": "146",
+    "name": "Electric Postcard",
+    "category": "Youth & modern",
+    "description": "Creative, spirited and memorable.",
+    "colours": [
+      "#E4F5FF",
+      "#193572",
+      "#F962B0"
+    ],
+    "colourNames": [
+      "Air blue",
+      "Cobalt navy",
+      "Hot pink"
+    ]
+  },
+  {
+    "id": "147-neon-journey",
+    "number": "147",
+    "name": "Neon Journey",
+    "category": "Youth & modern",
+    "description": "Bold, futuristic, youthful.",
+    "colours": [
+      "#E4F0F9",
+      "#25304F",
+      "#D4FA37"
+    ],
+    "colourNames": [
+      "Ice blue",
+      "Night slate",
+      "Neon lime"
+    ]
+  },
+  {
+    "id": "148-pop-holiday",
+    "number": "148",
+    "name": "Pop Holiday",
+    "category": "Youth & modern",
+    "description": "Expressive, lively, playful.",
+    "colours": [
+      "#FBE1EC",
+      "#42265B",
+      "#FF8537"
+    ],
+    "colourNames": [
+      "Bubble pink",
+      "Purple",
+      "Orange"
+    ]
+  },
+  {
+    "id": "149-fresh-frequency",
+    "number": "149",
+    "name": "Fresh Frequency",
+    "category": "Youth & modern",
+    "description": "Creative, fresh, contemporary.",
+    "colours": [
+      "#E1F7EC",
+      "#213B37",
+      "#8C67ED"
+    ],
+    "colourNames": [
+      "Mint",
+      "Deep green",
+      "Electric violet"
+    ]
+  },
+  {
+    "id": "150-vivid-world",
+    "number": "150",
+    "name": "Vivid World",
+    "category": "Youth & modern",
+    "description": "Confident, playful, bright.",
+    "colours": [
+      "#E5E4FE",
+      "#28317C",
+      "#F9BB25"
+    ],
+    "colourNames": [
+      "Lavender",
+      "Cobalt navy",
+      "Yellow"
+    ]
+  },
+  {
+    "id": "151-hot-weekend",
+    "number": "151",
+    "name": "Hot Weekend",
+    "category": "Youth & modern",
+    "description": "Daring, outgoing, modern.",
+    "colours": [
+      "#FFE1DA",
+      "#173D4A",
+      "#FA3271"
+    ],
+    "colourNames": [
+      "Peach",
+      "Dark teal",
+      "Hot pink"
+    ]
+  },
+  {
+    "id": "152-brightside",
+    "number": "152",
+    "name": "Brightside",
+    "category": "Youth & modern",
+    "description": "Bright, striking, optimistic.",
+    "colours": [
+      "#F6F4DD",
+      "#282742",
+      "#70DEED"
+    ],
+    "colourNames": [
+      "Pale lemon",
+      "Ink purple",
+      "Cyan"
+    ]
+  },
+  {
+    "id": "153-pulse",
+    "number": "153",
+    "name": "Pulse",
+    "category": "Youth & modern",
+    "description": "Fast, fresh, energetic.",
+    "colours": [
+      "#E5F6FF",
+      "#003769",
+      "#FFDC29"
+    ],
+    "colourNames": [
+      "Glacier",
+      "Cobalt",
+      "Yellow"
+    ]
+  },
+  {
+    "id": "154-colour-rush",
+    "number": "154",
+    "name": "Colour Rush",
+    "category": "Youth & modern",
+    "description": "Creative, daring, colourful.",
+    "colours": [
+      "#E0EAFD",
+      "#4F285F",
+      "#36D2A5"
+    ],
+    "colourNames": [
+      "Powder blue",
+      "Purple",
+      "Mint"
+    ]
+  },
+  {
+    "id": "155-cloud-pop",
+    "number": "155",
+    "name": "Cloud Pop",
+    "category": "Youth & modern",
+    "description": "Playful, expressive, contemporary.",
+    "colours": [
+      "#F1E8F6",
+      "#553F76",
+      "#EB6850"
+    ],
+    "colourNames": [
+      "Lilac",
+      "Purple",
+      "Coral"
+    ]
+  },
+  {
+    "id": "156-fresh-signal",
+    "number": "156",
+    "name": "Fresh Signal",
+    "category": "Youth & modern",
+    "description": "Bold, stylish, unmistakable.",
+    "colours": [
+      "#F1E9D9",
+      "#2F3939",
+      "#D43FC2"
+    ],
+    "colourNames": [
+      "Warm ivory",
+      "Charcoal",
+      "Magenta"
+    ]
+  },
+  {
+    "id": "157-alliance",
+    "number": "157",
+    "name": "Alliance",
+    "category": "Corporate & B2B",
+    "description": "Professional, collaborative, reliable.",
+    "colours": [
+      "#E8EBF2",
+      "#1E3652",
+      "#3C9A8B"
+    ],
+    "colourNames": [
+      "Cool grey",
+      "Navy",
+      "Teal"
+    ]
+  },
+  {
+    "id": "158-business-class",
+    "number": "158",
+    "name": "Business Class",
+    "category": "Corporate & B2B",
+    "description": "Polished, assured, businesslike.",
+    "colours": [
+      "#EDF0F3",
+      "#2B3045",
+      "#BFA763"
+    ],
+    "colourNames": [
+      "Silver",
+      "Midnight indigo",
+      "Gold"
+    ]
+  },
+  {
+    "id": "159-network",
+    "number": "159",
+    "name": "Network",
+    "category": "Corporate & B2B",
+    "description": "Connected, clear, composed.",
+    "colours": [
+      "#DFEDED",
+      "#164F60",
+      "#699BD3"
+    ],
+    "colourNames": [
+      "Mist",
+      "Deep teal",
+      "Blue"
+    ]
+  },
+  {
+    "id": "160-partner-link",
+    "number": "160",
+    "name": "Partner Link",
+    "category": "Corporate & B2B",
+    "description": "Balanced, dependable, warm.",
+    "colours": [
+      "#F1EBDD",
+      "#3D4E3E",
+      "#D2A84F"
+    ],
+    "colourNames": [
+      "Ivory",
+      "Dark sage",
+      "Bronze"
+    ]
+  },
+  {
+    "id": "161-exchange",
+    "number": "161",
+    "name": "Exchange",
+    "category": "Corporate & B2B",
+    "description": "Modern, structured, professional.",
+    "colours": [
+      "#E7E9F2",
+      "#433B5A",
+      "#6286D8"
+    ],
+    "colourNames": [
+      "Pale lavender",
+      "Deep slate",
+      "Blue"
+    ]
+  },
+  {
+    "id": "162-enterprise",
+    "number": "162",
+    "name": "Enterprise",
+    "category": "Corporate & B2B",
+    "description": "Efficient, clean, collaborative.",
+    "colours": [
+      "#F0F1EB",
+      "#253C37",
+      "#00A995"
+    ],
+    "colourNames": [
+      "White",
+      "Deep jade",
+      "Aqua"
+    ]
+  },
+  {
+    "id": "163-trade-bridge",
+    "number": "163",
+    "name": "Trade Bridge",
+    "category": "Corporate & B2B",
+    "description": "Connected, established, warm.",
+    "colours": [
+      "#E4EEF5",
+      "#1E4165",
+      "#DD8151"
+    ],
+    "colourNames": [
+      "Cloud blue",
+      "Navy",
+      "Copper"
+    ]
+  },
+  {
+    "id": "164-work-travel",
+    "number": "164",
+    "name": "Work & Travel",
+    "category": "Corporate & B2B",
+    "description": "Adaptable, professional, approachable.",
+    "colours": [
+      "#F5F0E8",
+      "#34445C",
+      "#83BDA7"
+    ],
+    "colourNames": [
+      "Linen",
+      "Slate navy",
+      "Mint"
+    ]
+  },
+  {
+    "id": "165-global-desk",
+    "number": "165",
+    "name": "Global Desk",
+    "category": "Corporate & B2B",
+    "description": "Orderly, capable, positive.",
+    "colours": [
+      "#E2E9EF",
+      "#334054",
+      "#E9B94D"
+    ],
+    "colourNames": [
+      "Pale grey-blue",
+      "Slate",
+      "Amber"
+    ]
+  },
+  {
+    "id": "166-agency-connect",
+    "number": "166",
+    "name": "Agency Connect",
+    "category": "Corporate & B2B",
+    "description": "Thoughtful, polished, distinctive.",
+    "colours": [
+      "#E9E6EF",
+      "#46375D",
+      "#C584A7"
+    ],
+    "colourNames": [
+      "Lilac grey",
+      "Indigo plum",
+      "Mauve"
+    ]
+  },
+  {
+    "id": "167-clear-exchange",
+    "number": "167",
+    "name": "Clear Exchange",
+    "category": "Corporate & B2B",
+    "description": "Accessible, connected, confident.",
+    "colours": [
+      "#E6F3F2",
+      "#174955",
+      "#F2C159"
+    ],
+    "colourNames": [
+      "Aqua mist",
+      "Dark teal",
+      "Gold"
+    ]
+  },
+  {
+    "id": "168-business-forward",
+    "number": "168",
+    "name": "Business Forward",
+    "category": "Corporate & B2B",
+    "description": "Focused, contemporary, practical.",
+    "colours": [
+      "#F4EDDF",
+      "#3F474F",
+      "#2B73DB"
+    ],
+    "colourNames": [
+      "Soft beige",
+      "Graphite",
+      "Clear blue"
+    ]
+  },
+  {
+    "id": "169-quiet-coast",
+    "number": "169",
+    "name": "Quiet Coast",
+    "category": "Calm & wellness",
+    "description": "Peaceful, steady and natural.",
+    "colours": [
+      "#F3F0E7",
+      "#305F68",
+      "#BFD1AB"
+    ],
+    "colourNames": [
+      "Oat white",
+      "Muted ocean",
+      "Soft sage"
+    ]
+  },
+  {
+    "id": "170-stone-sea",
+    "number": "170",
+    "name": "Stone & Sea",
+    "category": "Calm & wellness",
+    "description": "Measured, neat and calming.",
+    "colours": [
+      "#E8E3DB",
+      "#344B57",
+      "#65B7BB"
+    ],
+    "colourNames": [
+      "Limestone",
+      "Slate blue",
+      "Sea glass"
+    ]
+  },
+  {
+    "id": "171-blue-hour",
+    "number": "171",
+    "name": "Blue Hour",
+    "category": "Calm & wellness",
+    "description": "Thoughtful, quiet and elegant.",
+    "colours": [
+      "#E3E5EB",
+      "#293D58",
+      "#C291B5"
+    ],
+    "colourNames": [
+      "Cloud grey",
+      "Twilight navy",
+      "Dusty mauve"
+    ]
+  },
+  {
+    "id": "172-olive-retreat",
+    "number": "172",
+    "name": "Olive Retreat",
+    "category": "Calm & wellness",
+    "description": "Earthy, comfortable and slow-paced.",
+    "colours": [
+      "#F1E6D2",
+      "#4D5743",
+      "#CD8A5A"
+    ],
+    "colourNames": [
+      "Linen",
+      "Moss olive",
+      "Copper clay"
+    ]
+  },
+  {
+    "id": "173-soft-landing",
+    "number": "173",
+    "name": "Soft Landing",
+    "category": "Calm & wellness",
+    "description": "Gentle, reassuring and modern.",
+    "colours": [
+      "#F7F1EB",
+      "#32596B",
+      "#C6A3D2"
+    ],
+    "colourNames": [
+      "Porcelain",
+      "Blue grey",
+      "Lilac"
+    ]
+  },
+  {
+    "id": "174-sandstone",
+    "number": "174",
+    "name": "Sandstone",
+    "category": "Calm & wellness",
+    "description": "Warm, restful and understated.",
+    "colours": [
+      "#EDEDE4",
+      "#59432F",
+      "#D8BFA0"
+    ],
+    "colourNames": [
+      "Warm neutral",
+      "Mocha",
+      "Soft beige"
+    ]
+  },
+  {
+    "id": "175-still-water",
+    "number": "175",
+    "name": "Still Water",
+    "category": "Calm & wellness",
+    "description": "Restful, cool, gentle.",
+    "colours": [
+      "#DAEBE9",
+      "#4D6870",
+      "#A6C9B7"
+    ],
+    "colourNames": [
+      "Sea mist",
+      "Slate teal",
+      "Sage"
+    ]
+  },
+  {
+    "id": "176-slow-morning",
+    "number": "176",
+    "name": "Slow Morning",
+    "category": "Calm & wellness",
+    "description": "Warm, simple, unhurried.",
+    "colours": [
+      "#F4E8DC",
+      "#5B5A4D",
+      "#CFA78C"
+    ],
+    "colourNames": [
+      "Warm linen",
+      "Olive grey",
+      "Clay"
+    ]
+  },
+  {
+    "id": "177-cloud-garden",
+    "number": "177",
+    "name": "Cloud Garden",
+    "category": "Calm & wellness",
+    "description": "Quiet, restorative, soft.",
+    "colours": [
+      "#EAF0E2",
+      "#4F6656",
+      "#C5B4D7"
+    ],
+    "colourNames": [
+      "Pale leaf",
+      "Sage green",
+      "Lilac"
+    ]
+  },
+  {
+    "id": "178-quiet-sands",
+    "number": "178",
+    "name": "Quiet Sands",
+    "category": "Calm & wellness",
+    "description": "Natural, soothing, balanced.",
+    "colours": [
+      "#F0E4D0",
+      "#726342",
+      "#A1BBB8"
+    ],
+    "colourNames": [
+      "Sand",
+      "Olive brown",
+      "Soft aqua"
+    ]
+  },
+  {
+    "id": "179-breathe",
+    "number": "179",
+    "name": "Breathe",
+    "category": "Calm & wellness",
+    "description": "Open, gentle, composed.",
+    "colours": [
+      "#E4EDF1",
+      "#4A5B73",
+      "#D6BA92"
+    ],
+    "colourNames": [
+      "Cloud blue",
+      "Slate",
+      "Warm oat"
+    ]
+  },
+  {
+    "id": "180-morning-light",
+    "number": "180",
+    "name": "Morning Light",
+    "category": "Calm & wellness",
+    "description": "Comforting, gentle, welcoming.",
+    "colours": [
+      "#F8F1DD",
+      "#53625D",
+      "#E0B78A"
+    ],
+    "colourNames": [
+      "Ivory",
+      "Grey green",
+      "Apricot"
+    ]
+  }
+]
