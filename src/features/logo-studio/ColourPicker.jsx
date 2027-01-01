@@ -11,6 +11,12 @@ import {
 } from './colourUtils.js';
 
 const HEX_RADIUS = 10.9;
+// Matches the visual circle order in Choose colours: Primary (1), Light (0), Accent (2)
+const SLOT_OPTIONS = [
+  { slotIndex: 1, label: 'Primary' },
+  { slotIndex: 0, label: 'Light' },
+  { slotIndex: 2, label: 'Accent' },
+];
 
 function hexPolygonPoints(cx, cy, radius) {
   const pts = [];
@@ -34,14 +40,16 @@ export default function ColourPicker({
   canReturnToCurated,
   onReturnToCurated,
   recentColours,
+  logoRegions = [],
+  onPaintRegionWithColour,
 }) {
   const svAreaRef = useRef(null);
   const draggingRef = useRef(false);
 
-  const [draftColour, setDraftColour] = useState(
-    () => normalizeHex(activeColour) || '#102B46'
-  );
-  const [hueOverride, setHueOverride] = useState(null);
+  const initialHex = normalizeHex(activeColour) || '#102B46';
+  const [draftColour, setDraftColour] = useState(initialHex);
+  // Explicit HSV state prevents hue jumping/resetting when dragging near black/white/grey
+  const [hsv, setHsv] = useState(() => hexToHsv(initialHex));
   const [hexTextDraft, setHexTextDraft] = useState(null);
   const [hexError, setHexError] = useState('');
   const [showAdvanced, setShowAdvanced] = useState(false);
@@ -49,17 +57,29 @@ export default function ColourPicker({
   const [showSaveForm, setShowSaveForm] = useState(false);
 
   const rgb = hexToRgb(draftColour);
-  const derivedHsv = hexToHsv(draftColour);
-  const currentHue =
-    derivedHsv.s === 0 && hueOverride !== null ? hueOverride : derivedHsv.h;
-  const currentSat = derivedHsv.s;
-  const currentVal = derivedHsv.v;
-  const pureHueHex = hsvToHex(currentHue, 100, 100);
+  const pureHueHex = hsvToHex(hsv.h, 100, 100);
 
-  function setValidDraft(nextHex) {
+  function setFromHex(nextHex) {
     const valid = normalizeHex(nextHex);
     if (!valid) return;
     setDraftColour(valid);
+    const parsed = hexToHsv(valid);
+    setHsv((prev) => ({
+      h: parsed.s === 0 ? prev.h : parsed.h,
+      s: parsed.s,
+      v: parsed.v,
+    }));
+    setHexTextDraft(null);
+    setHexError('');
+  }
+
+  function setFromHsv(nextH, nextS, nextV) {
+    const clampedH = ((Math.round(nextH) % 360) + 360) % 360;
+    const clampedS = Math.max(0, Math.min(100, Math.round(nextS)));
+    const clampedV = Math.max(0, Math.min(100, Math.round(nextV)));
+    const nextHex = hsvToHex(clampedH, clampedS, clampedV);
+    setHsv({ h: clampedH, s: clampedS, v: clampedV });
+    setDraftColour(nextHex);
     setHexTextDraft(null);
     setHexError('');
   }
@@ -70,9 +90,7 @@ export default function ColourPicker({
     const rect = box.getBoundingClientRect();
     const xRatio = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
     const yRatio = Math.max(0, Math.min(1, (clientY - rect.top) / rect.height));
-    const nextS = Math.round(xRatio * 100);
-    const nextV = Math.round((1 - yRatio) * 100);
-    setValidDraft(hsvToHex(currentHue, nextS, nextV));
+    setFromHsv(hsv.h, xRatio * 100, (1 - yRatio) * 100);
   }
 
   function handleSvPointerDown(event) {
@@ -95,23 +113,22 @@ export default function ColourPicker({
 
   function handleSvKeyDown(event) {
     const step = event.shiftKey ? 10 : 2;
-    let nextS = currentSat;
-    let nextV = currentVal;
-    if (event.key === 'ArrowRight') nextS = Math.min(100, currentSat + step);
-    else if (event.key === 'ArrowLeft') nextS = Math.max(0, currentSat - step);
-    else if (event.key === 'ArrowUp') nextV = Math.min(100, currentVal + step);
-    else if (event.key === 'ArrowDown') nextV = Math.max(0, currentVal - step);
+    let nextS = hsv.s;
+    let nextV = hsv.v;
+    if (event.key === 'ArrowRight') nextS = Math.min(100, hsv.s + step);
+    else if (event.key === 'ArrowLeft') nextS = Math.max(0, hsv.s - step);
+    else if (event.key === 'ArrowUp') nextV = Math.min(100, hsv.v + step);
+    else if (event.key === 'ArrowDown') nextV = Math.max(0, hsv.v - step);
     else return;
     event.preventDefault();
-    setValidDraft(hsvToHex(currentHue, nextS, nextV));
+    setFromHsv(hsv.h, nextS, nextV);
   }
 
   function handleHueChange(val) {
-    const h = Number(val);
-    setHueOverride(h);
-    const effS = currentSat === 0 ? 75 : currentSat;
-    const effV = currentVal === 0 ? 80 : currentVal;
-    setValidDraft(hsvToHex(h, effS, effV));
+    const nextH = Number(val);
+    const effS = hsv.s === 0 ? 75 : hsv.s;
+    const effV = hsv.v === 0 ? 80 : hsv.v;
+    setFromHsv(nextH, effS, effV);
   }
 
   function handleHexInputChange(raw) {
@@ -119,7 +136,12 @@ export default function ColourPicker({
     const valid = normalizeHex(raw);
     if (valid) {
       setDraftColour(valid);
-      setHueOverride(null);
+      const parsed = hexToHsv(valid);
+      setHsv((prev) => ({
+        h: parsed.s === 0 ? prev.h : parsed.h,
+        s: parsed.s,
+        v: parsed.v,
+      }));
       setHexError('');
     } else {
       setHexError('Enter a valid 6-digit HEX (e.g. #102B46).');
@@ -132,8 +154,7 @@ export default function ColourPicker({
       Math.min(255, parseInt(rawValue || '0', 10) || 0)
     );
     const nextRgb = { ...rgb, [channel]: numeric };
-    setHueOverride(null);
-    setValidDraft(rgbToHex(nextRgb.r, nextRgb.g, nextRgb.b));
+    setFromHex(rgbToHex(nextRgb.r, nextRgb.g, nextRgb.b));
   }
 
   function handleUseThisColour() {
@@ -187,15 +208,11 @@ export default function ColourPicker({
                   tabIndex={0}
                   aria-label={`Select colour ${cell.label}`}
                   aria-pressed={isSelected}
-                  onClick={() => {
-                    setHueOverride(null);
-                    setValidDraft(cell.hex);
-                  }}
+                  onClick={() => setFromHex(cell.hex)}
                   onKeyDown={(event) => {
                     if (event.key === 'Enter' || event.key === ' ') {
                       event.preventDefault();
-                      setHueOverride(null);
-                      setValidDraft(cell.hex);
+                      setFromHex(cell.hex);
                     }
                   }}
                   className="cursor-pointer transition-opacity hover:opacity-85"
@@ -221,7 +238,7 @@ export default function ColourPicker({
                 <button
                   key={hex}
                   type="button"
-                  onClick={() => setValidDraft(hex)}
+                  onClick={() => setFromHex(hex)}
                   aria-label={`Select neutral ${hex}`}
                   aria-pressed={isSelected}
                   title={hex}
@@ -250,8 +267,8 @@ export default function ColourPicker({
             aria-label="Saturation and brightness area. Use arrow keys to adjust."
             aria-valuemin={0}
             aria-valuemax={100}
-            aria-valuenow={currentSat}
-            aria-valuetext={`Saturation ${currentSat}%, Brightness ${currentVal}%`}
+            aria-valuenow={hsv.s}
+            aria-valuetext={`Saturation ${hsv.s}%, Brightness ${hsv.v}%`}
             onPointerDown={handleSvPointerDown}
             onPointerMove={handleSvPointerMove}
             onPointerUp={handleSvPointerUp}
@@ -267,8 +284,8 @@ export default function ColourPicker({
               aria-hidden="true"
               className="pointer-events-none absolute h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white shadow-[0_0_0_1.5px_#17191C]"
               style={{
-                left: `${currentSat}%`,
-                top: `${100 - currentVal}%`,
+                left: `${hsv.s}%`,
+                top: `${100 - hsv.v}%`,
                 backgroundColor: draftColour,
               }}
             />
@@ -283,7 +300,7 @@ export default function ColourPicker({
               type="range"
               min="0"
               max="359"
-              value={currentHue}
+              value={hsv.h}
               onChange={(event) => handleHueChange(event.target.value)}
               className="h-3 w-full cursor-pointer appearance-none rounded-full border border-black/10"
               style={{
@@ -307,10 +324,7 @@ export default function ColourPicker({
                 value={draftColour}
                 onChange={(event) => {
                   const valid = normalizeHex(event.target.value);
-                  if (valid) {
-                    setHueOverride(null);
-                    setValidDraft(valid);
-                  }
+                  if (valid) setFromHex(valid);
                 }}
                 aria-label="Browser native colour picker"
                 className="absolute -inset-2 h-10 w-10 cursor-pointer border-0 bg-transparent p-0"
@@ -342,8 +356,49 @@ export default function ColourPicker({
           )}
         </div>
 
-        {/* Optional compact disclosure for RGB, Working Slots, Recents & Save Custom Palette */}
-        <div className="mt-4">
+        {/* Quick 1-click apply to any palette swatch slot (aligned with Choose colours circles) */}
+        <div className="mt-4 rounded-xl border border-[#EAE9E4] bg-[#FAF9F6] p-3">
+          <div className="mb-2 flex items-center justify-between text-[11px]">
+            <span className="font-semibold text-[#17191C]">
+              Replace palette swatch
+            </span>
+            {canReturnToCurated && (
+              <button
+                type="button"
+                onClick={onReturnToCurated}
+                className="cursor-pointer text-[10px] font-medium text-[#17191C] underline"
+              >
+                Restore curated
+              </button>
+            )}
+          </div>
+          <div className="grid grid-cols-3 gap-1.5">
+            {SLOT_OPTIONS.map(({ slotIndex, label }) => {
+              const slotHex = paletteColours[slotIndex] || '#102B46';
+              return (
+                <button
+                  key={`replace-${slotIndex}`}
+                  type="button"
+                  onClick={() => onReplacePaletteSlot(slotIndex, draftColour)}
+                  className="flex min-h-[34px] cursor-pointer items-center justify-center gap-1.5 rounded-lg border border-[#DCDCD5] bg-white px-2 text-[11px] font-medium text-[#17191C] hover:border-[#1B2026]"
+                  title={`Replace ${label} (${slotHex}) with ${draftColour}`}
+                >
+                  <span
+                    className="h-3.5 w-3.5 shrink-0 rounded-full border border-black/15"
+                    style={{
+                      backgroundColor: slotHex,
+                      color: getContrastTextForHex(slotHex),
+                    }}
+                  />
+                  {label}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Optional compact disclosure for direct region apply, RGB, Save Palette & Recents */}
+        <div className="mt-3.5">
           <button
             type="button"
             onClick={() => setShowAdvanced((open) => !open)}
@@ -351,12 +406,35 @@ export default function ColourPicker({
             className="cursor-pointer text-xs font-medium text-[#6B6962] underline underline-offset-4 hover:text-[#17191C]"
           >
             {showAdvanced
-              ? 'Hide RGB, palette slots & recents'
-              : 'RGB values, palette slots & recent colours'}
+              ? 'Hide RGB, direct part paint & recents'
+              : 'RGB values, paint a part directly & recents'}
           </button>
 
           {showAdvanced && (
             <div className="mt-3 space-y-3 rounded-xl border border-[#EAE9E4] bg-[#FAF9F6] p-3">
+              {/* Direct apply to specific logo region */}
+              {logoRegions.length > 0 && onPaintRegionWithColour && (
+                <div>
+                  <p className="mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-[#6B6962]">
+                    Apply {draftColour} directly to
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {logoRegions.map((region) => (
+                      <button
+                        key={region.id}
+                        type="button"
+                        onClick={() =>
+                          onPaintRegionWithColour(region.id, draftColour)
+                        }
+                        className="min-h-[28px] cursor-pointer rounded-lg border border-[#D8D7D0] bg-white px-2.5 py-1 text-[11px] font-medium text-[#17191C] hover:border-[#1B2026]"
+                      >
+                        {region.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* RGB inputs */}
               <div className="grid grid-cols-3 gap-2">
                 {[
@@ -384,55 +462,20 @@ export default function ColourPicker({
                 ))}
               </div>
 
-              {/* Working palette slots */}
+              {/* Save custom palette locally */}
               <div>
-                <div className="mb-1.5 flex items-center justify-between text-[11px]">
-                  <span className="font-medium text-[#17191C]">
-                    Replace working slot
-                  </span>
-                  {canReturnToCurated && (
-                    <button
-                      type="button"
-                      onClick={onReturnToCurated}
-                      className="cursor-pointer text-[10px] font-medium text-[#17191C] underline"
-                    >
-                      Restore curated
-                    </button>
-                  )}
-                </div>
-                <div className="grid grid-cols-3 gap-1.5">
-                  {paletteColours.map((slotHex, idx) => (
-                    <button
-                      key={`slot-${idx}`}
-                      type="button"
-                      onClick={() => onReplacePaletteSlot(idx, draftColour)}
-                      className="flex min-h-[32px] cursor-pointer items-center justify-center gap-1.5 rounded-lg border border-[#DCDCD5] bg-white px-2 text-[11px] font-medium text-[#17191C] hover:bg-[#F0EFEA]"
-                      title={`Replace slot ${idx + 1} (${slotHex}) with ${draftColour}`}
-                    >
-                      <span
-                        className="h-3.5 w-3.5 rounded-full border border-black/15"
-                        style={{
-                          backgroundColor: slotHex,
-                          color: getContrastTextForHex(slotHex),
-                        }}
-                      />
-                      Set {idx + 1}
-                    </button>
-                  ))}
-                </div>
-
                 {!showSaveForm ? (
                   <button
                     type="button"
                     onClick={() => setShowSaveForm(true)}
-                    className="mt-2 min-h-[30px] w-full cursor-pointer rounded-lg border border-dashed border-[#C7C6BE] bg-white px-2 py-1 text-[11px] font-medium text-[#57534E] hover:border-[#1B2026] hover:text-[#17191C]"
+                    className="min-h-[32px] w-full cursor-pointer rounded-lg border border-dashed border-[#C7C6BE] bg-white px-2 py-1 text-[11px] font-medium text-[#57534E] hover:border-[#1B2026] hover:text-[#17191C]"
                   >
-                    + Save working palette locally
+                    + Save working palette on this device
                   </button>
                 ) : (
                   <form
                     onSubmit={handleSavePaletteSubmit}
-                    className="mt-2 flex gap-1.5"
+                    className="flex gap-1.5"
                   >
                     <input
                       type="text"
@@ -465,10 +508,7 @@ export default function ColourPicker({
                       <button
                         key={hex}
                         type="button"
-                        onClick={() => {
-                          setHueOverride(null);
-                          setValidDraft(hex);
-                        }}
+                        onClick={() => setFromHex(hex)}
                         aria-label={`Select recent colour ${hex}`}
                         title={hex}
                         className="h-6 w-6 cursor-pointer rounded-full border border-black/15"
@@ -483,7 +523,7 @@ export default function ColourPicker({
         </div>
       </div>
 
-      {/* Bottom Cancel + Use this colour footer matching Screen 04 */}
+      {/* Bottom Cancel + Use this colour footer with live colour dot */}
       <div className="border-t border-[#EFECE6] bg-white px-5 py-4">
         <button
           type="button"
@@ -495,9 +535,14 @@ export default function ColourPicker({
         <button
           type="button"
           onClick={handleUseThisColour}
-          className="min-h-[44px] w-full cursor-pointer rounded-xl bg-[#1B2026] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#2F3640]"
+          className="flex min-h-[44px] w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#1B2026] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#2F3640]"
         >
-          Use this colour
+          <span
+            className="h-4 w-4 shrink-0 rounded-full border border-white/40"
+            style={{ backgroundColor: draftColour }}
+            aria-hidden="true"
+          />
+          <span>Use this colour ({draftColour})</span>
         </button>
       </div>
     </div>

@@ -221,18 +221,35 @@ export default function LogoStudio() {
   function handleReplacePaletteSlot(slotIndex, hex) {
     const valid = normalizeHex(hex);
     if (!valid) return;
+    const oldSlotHex = normalizeHex(currentEntry.paletteColours[slotIndex]);
     const nextPaletteColours = [...currentEntry.paletteColours];
     nextPaletteColours[slotIndex] = valid;
 
+    // Also recolour any logo regions currently using that slot's old colour so replacing
+    // a palette swatch immediately updates both the palette circle and the logo artwork.
+    const nextRegionColours = { ...currentEntry.regionColours };
+    for (const region of currentLogo.regions) {
+      if (
+        normalizeHex(nextRegionColours[region.id]) === oldSlotHex ||
+        region.defaultSlot === slotIndex
+      ) {
+        if (normalizeHex(nextRegionColours[region.id]) === oldSlotHex) {
+          nextRegionColours[region.id] = valid;
+        }
+      }
+    }
+
     updateCurrentConcept((entry) =>
       pushConceptSnapshot(entry, {
-        regionColours: { ...entry.regionColours },
+        regionColours: nextRegionColours,
         paletteId: entry.paletteId,
         paletteColours: nextPaletteColours,
       })
     );
+    setActiveColour(valid);
     setRecentColours((prev) => pushRecentColour(prev, valid));
-    announce(`Updated swatch ${slotIndex + 1} to ${valid}.`);
+    const slotNames = ['Light', 'Primary', 'Accent'];
+    announce(`Replaced ${slotNames[slotIndex] || 'swatch'} colour with ${valid}.`);
   }
 
   function handleSaveCustomPalette(name) {
@@ -711,7 +728,10 @@ export default function LogoStudio() {
                 onSelectActiveColour={handleSelectActiveColour}
                 onConfirmColour={(hex) => {
                   setActiveDrawer(null);
-                  announce(`Selected ${hex}. Tap any part of the logo to paint.`);
+                  if (workspaceView !== 'logo') {
+                    setWorkspaceView('logo');
+                  }
+                  announce(`Selected ${hex}. Click any part of the logo to paint.`);
                 }}
                 onCancel={() => setActiveDrawer(null)}
                 paletteColours={currentEntry.paletteColours}
@@ -720,6 +740,11 @@ export default function LogoStudio() {
                 canReturnToCurated={workingSlotsDifferFromCurated}
                 onReturnToCurated={handleReturnToCuratedSlots}
                 recentColours={recentColours}
+                logoRegions={currentLogo.regions}
+                onPaintRegionWithColour={(regionId, hex) => {
+                  handleSelectActiveColour(hex, { recordRecent: true });
+                  handleRegionPaint(regionId, hex);
+                }}
               />
             )}
           </div>

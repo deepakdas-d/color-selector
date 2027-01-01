@@ -14,6 +14,9 @@ export default function ColourControls({
   totalPaletteCount,
 }) {
   const normalizedActive = normalizeHex(activeColour) || paletteColours[1];
+  const isCustomBrush = !paletteColours.some(
+    (c) => normalizeHex(c) === normalizedActive
+  );
 
   return (
     <div className="flex flex-col">
@@ -95,9 +98,17 @@ export default function ColourControls({
       </div>
 
       {/* Selected colour summary */}
-      <div className="mt-5 border-t border-[#F0EFEA] pt-4">
+      <div
+        className={`mt-5 rounded-xl border p-3 transition-colors ${
+          isCustomBrush
+            ? 'border-[#1B2026] bg-[#FAF9F6]'
+            : 'border-transparent border-t-[#F0EFEA] rounded-none px-0 pb-0 pt-4'
+        }`}
+      >
         <div className="flex items-center justify-between gap-2">
-          <span className="text-xs text-[#6B6962]">Selected colour</span>
+          <span className="text-xs font-medium text-[#57534E]">
+            {isCustomBrush ? 'Custom colour active' : 'Selected colour'}
+          </span>
           <button
             type="button"
             onClick={onCyclePaletteSlots}
@@ -109,17 +120,22 @@ export default function ColourControls({
 
         <div className="mt-2 flex items-center gap-2.5">
           <span
-            className="h-6 w-6 shrink-0 rounded-full border border-black/15"
+            className="h-7 w-7 shrink-0 rounded-full border border-black/15"
             style={{ backgroundColor: normalizedActive }}
             aria-hidden="true"
           />
           <span className="font-mono text-sm font-bold text-[#17191C]">
             {normalizedActive}
           </span>
+          {isCustomBrush && (
+            <span className="ml-auto rounded-full bg-[#1B2026] px-2 py-0.5 text-[10px] font-semibold text-white">
+              Ready to paint
+            </span>
+          )}
         </div>
 
         <p className="mt-1.5 text-xs text-[#6B6962]">
-          Tap any coloured area to apply.
+          Tap any coloured area on the logo to apply.
         </p>
       </div>
     </div>
